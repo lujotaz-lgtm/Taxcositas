@@ -1,0 +1,2159 @@
+<!doctype html>
+<html lang="es" data-season="navidad">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Taxcositas — Tazas sublimadas de 11 oz desde 1 pieza: 1 a 35 piezas a $50 MXN c/u y desde 36 piezas (sueltas, por caja o combinadas) a $28 MXN c/u. Caja surtida de 36 por $1,008 MXN, con hasta 4 modelos diferentes por caja (mínimo de impresión de 9 piezas por modelo), más envío, con diseños de temporada para toda ocasión." />
+<link rel="icon" href="data:," />
+<title>Taxcositas — Tazas al mayoreo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+<script>
+/* Tema de temporada automático: se elige según la fecha del visitante. */
+(function(){
+  var d = new Date(), m = d.getMonth() + 1, day = d.getDate(), s = 'general';
+  if (m === 11 || m === 12 || (m === 1 && day <= 6)) s = 'navidad';
+  else if ((m === 1 && day >= 20) || (m === 2 && day <= 14)) s = 'valentin';
+  else if ((m === 4 && day >= 15) || (m === 5 && day <= 10)) s = 'madres';
+  else if ((m === 5 && day >= 15) || m === 6 || (m === 7 && day <= 15)) s = 'graduaciones';
+  document.documentElement.setAttribute('data-season', s);
+})();
+</script>
+<style>
+  :root{
+    --bg:#fdf9f3;
+    --bg-soft:#f7efe3;
+    --surface:#ffffff;
+    --ink:#2c2016;
+    --ink-soft:#5c4c3a;
+    --ink-faint:#8a7762;
+    --line:#e8dcc9;
+    --accent:#9c2b2e;
+    --accent-dark:#7c1f22;
+    --accent-soft:#f9ecec;
+    --gold:#b8862e;
+    --gold-soft:#faf0da;
+    --green:#2f6b4f;
+    --green-soft:#e8f2ec;
+    --season:#2f6b4f;
+    --season-soft:#e8f2ec;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(60,38,16,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1611;
+      --bg-soft:#241c15;
+      --surface:#2a2119;
+      --ink:#f3e9dc;
+      --ink-soft:#d3c2ab;
+      --ink-faint:#a68f72;
+      --line:#40342a;
+      --accent:#e0787a;
+      --accent-dark:#f0a3a5;
+      --accent-soft:#3a2224;
+      --gold:#d9a94e;
+      --gold-soft:#352b1a;
+      --green:#7fc49e;
+      --green-soft:#1e2f26;
+      --season:#7fc49e;
+      --season-soft:#1e2f26;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  /* ---------- Temas de temporada (automáticos según la fecha) ---------- */
+  html[data-season="navidad"]{
+    --bg:#fbf5ea; --bg-soft:#f5ead3; --line:#e6d3b3;
+    --accent:#a11d24; --accent-dark:#7d1218; --accent-soft:#f9e7e1;
+    --gold-soft:#f8ecd2;
+    --season:#1e5b3a; --season-soft:#e4efe4;
+  }
+  html[data-season="valentin"]{
+    --bg:#fdf6f3; --bg-soft:#f9ebe7; --line:#ecd2cd;
+    --accent:#b2335c; --accent-dark:#8e2547; --accent-soft:#fae8ee;
+    --season:#b2335c; --season-soft:#fae8ee;
+  }
+  html[data-season="madres"]{
+    --bg:#fbf5f6; --bg-soft:#f6e9ee; --line:#e9d2dd;
+    --accent:#a34a72; --accent-dark:#823658; --accent-soft:#f8e7ef;
+    --season:#a34a72; --season-soft:#f8e7ef;
+  }
+  html[data-season="graduaciones"]{
+    --bg:#f7f5ef; --bg-soft:#efe9db; --line:#ddd2ba;
+    --accent:#3d4f7a; --accent-dark:#2d3c5e; --accent-soft:#e7ebf3;
+    --season:#3d4f7a; --season-soft:#e7ebf3;
+  }
+  @media (prefers-color-scheme: dark){
+    html[data-season="navidad"]{
+      --bg:#1d1712; --bg-soft:#261c14; --surface:#2c2119; --line:#453523;
+      --accent:#ef8589; --accent-dark:#f4abad; --accent-soft:#3c2224;
+      --gold-soft:#372c19; --season:#8fd0a8; --season-soft:#1e2f26;
+    }
+    html[data-season="valentin"]{
+      --accent:#f08fab; --accent-dark:#f7b8c8; --accent-soft:#3a2129;
+      --season:#f08fab; --season-soft:#3a2129;
+    }
+    html[data-season="madres"]{
+      --accent:#e79ac0; --accent-dark:#f2bcd6; --accent-soft:#37222d;
+      --season:#e79ac0; --season-soft:#37222d;
+    }
+    html[data-season="graduaciones"]{
+      --accent:#9db4e4; --accent-dark:#bccdf0; --accent-soft:#232c40;
+      --season:#9db4e4; --season-soft:#232c40;
+    }
+  }
+  .garland{height:9px;background:repeating-linear-gradient(90deg,var(--accent) 0 30px,var(--gold) 30px 60px,var(--season) 60px 90px)}
+  html[data-season="general"] .garland{display:none}
+  .season-banner{
+    display:flex;align-items:center;justify-content:center;gap:9px;text-align:center;
+    padding:10px 16px;font-size:14.5px;font-weight:600;color:var(--ink);
+    background:var(--season-soft);border-bottom:1px solid var(--line);
+  }
+  html[data-season="general"] .season-banner{display:none}
+  .season-banner svg{width:18px;height:18px;flex:none;color:var(--accent);display:none}
+  html[data-season="navidad"] .season-banner svg.i-navidad{display:block}
+  html[data-season="valentin"] .season-banner svg.i-valentin{display:block}
+  html[data-season="madres"] .season-banner svg.i-madres{display:block}
+  html[data-season="graduaciones"] .season-banner svg.i-graduaciones{display:block}
+  #snow{position:fixed;top:0;left:0;z-index:40;pointer-events:none;display:none}
+  html[data-season="navidad"] #snow{display:block}
+  .occ-badge{
+    display:none;position:absolute;top:14px;right:14px;font-size:11px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+    background:var(--accent-soft);border-radius:999px;padding:4px 9px;
+  }
+  .occ.current{border-color:var(--accent);box-shadow:var(--shadow)}
+  .occ.current .occ-badge{display:inline-block}
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0}
+  p{margin:0}
+  a{color:var(--accent)}
+  img{max-width:100%;display:block}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{ min-height:2.25rem; }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:44px 0 36px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+  .brandline{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  .brand-mark{
+    width:42px;height:42px;border-radius:50%;flex:none;
+    background:var(--accent);color:#fff;display:grid;place-items:center;
+    font-family:"Playfair Display",serif;font-size:22px;font-weight:700;
+  }
+  .brand-name{font-family:"Playfair Display",serif;font-size:24px;font-weight:700;letter-spacing:.01em}
+  .brand-sub{font-size:12.5px;color:var(--ink-faint);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+  .hero h1{font-size:clamp(27px,4.3vw,43px);font-weight:600;margin-bottom:14px}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero-lead{font-size:17.5px;color:var(--ink-soft);max-width:34em;margin-bottom:22px}
+  .price-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+  .price-chip{
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;
+    padding:8px 16px;font-size:14.5px;font-weight:600;display:inline-flex;gap:7px;align-items:baseline;
+  }
+  .price-chip b{color:var(--accent);font-size:17px}
+  .price-chip span{color:var(--ink-faint);font-weight:500}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:999px;padding:12px 24px;font-size:15.5px;font-weight:600;
+    text-decoration:none;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;min-height:48px;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-dark)}
+  @media (prefers-color-scheme: dark){ .btn-primary{color:#1c1212} .btn-primary:hover{color:#1c1212} }
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--gold)}
+  .btn-whatsapp{background:#128c4a;color:#fff}
+  .btn-whatsapp:hover{background:#0d7040}
+  .btn-whatsapp svg{width:20px;height:20px;flex:none}
+  .hero-note{font-size:13.5px;color:var(--ink-faint);margin-top:14px}
+  .distributor-legend{
+    display:flex;align-items:center;gap:8px;margin:-4px 0 16px;
+    font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--gold);
+  }
+  .distributor-legend::before{content:"";width:24px;height:1px;background:var(--gold);flex:none}
+  .foot-distributor{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+  .hero-photo{
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);background:var(--surface);
+  }
+  .hero-photo img{width:100%;height:auto;aspect-ratio:403/283;object-fit:cover}
+  .hero-photo figcaption{
+    padding:12px 18px;font-size:13.5px;color:var(--ink-soft);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+  .hero-photo figcaption b{color:var(--ink)}
+
+  /* ---------- Sections ---------- */
+  section{padding:48px 0}
+  .section-head{max-width:640px;margin-bottom:28px}
+  .section-head h2{font-size:clamp(26px,3.4vw,34px);font-weight:600;margin-bottom:8px}
+  .section-head p{color:var(--ink-soft);font-size:16px}
+
+  /* Occasions */
+  .occ-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .occ{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 20px 16px;position:relative;
+  }
+  .occ .dot{width:10px;height:10px;border-radius:50%;margin-bottom:12px}
+  .occ h3{font-size:19px;font-weight:600;margin-bottom:5px;font-family:"DM Sans",sans-serif}
+  .occ p{font-size:14.5px;color:var(--ink-soft)}
+  .occ-note{margin-top:16px;font-size:14.5px;color:var(--ink-soft)}
+  .occ-note b{color:var(--ink)}
+
+  /* Gallery — Diseños de Navidad */
+  .gallery-band{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .g-item{
+    margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;
+  }
+  .g-item button{
+    display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;
+    min-height:0;font-family:inherit;
+  }
+  .g-item img{width:100%;height:auto}
+  .g-item figcaption{
+    padding:12px 16px 14px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;
+  }
+  .g-item figcaption b{font-size:15px;color:var(--ink)}
+  .g-item figcaption span{font-size:13px;color:var(--ink-faint);font-weight:600;white-space:nowrap}
+  .gallery-note{margin-top:18px;font-size:14.5px;color:var(--ink-soft)}
+  .gallery-note b{color:var(--ink)}
+  .lightbox{
+    position:fixed;inset:0;z-index:50;background:rgba(20,12,6,.88);
+    display:none;align-items:center;justify-content:center;padding:20px;
+  }
+  .lightbox.open{display:flex}
+  .lightbox figure{margin:0;max-width:1000px;width:100%}
+  .lightbox img{width:100%;height:auto;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .lightbox figcaption{
+    color:#f3e9dc;text-align:center;font-size:15px;margin-top:14px;font-weight:600;
+  }
+  .lightbox-close{
+    position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.35);color:#fff;
+    font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;font-family:inherit;
+  }
+  .lightbox-close:hover{background:rgba(0,0,0,.6)}
+
+  /* Personalization / special events */
+  .perso-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .perso-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .perso-card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 11px;margin-bottom:14px}
+  .perso-card .tag.gold{color:var(--gold);background:var(--gold-soft)}
+  .perso-card h3{font-size:21px;margin-bottom:8px}
+  .perso-card>p{font-size:15px;color:var(--ink-soft);margin-bottom:14px}
+  .perso-card ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+  .perso-card li{font-size:14.5px;color:var(--ink-soft);padding-left:22px;position:relative}
+  .perso-card li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .perso-card.gold-card li::before{background:var(--gold)}
+  .perso-card li b{color:var(--ink)}
+  .perso-example{margin-top:16px;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:13px 15px;font-size:14.5px;line-height:1.5}
+  .perso-example span{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:4px}
+  .perso-example em{font-family:"Playfair Display",Georgia,serif;font-size:16px;color:var(--ink)}
+  .perso-note{margin-top:16px;font-size:14.5px;color:var(--ink-soft)}
+  .perso-note b{color:var(--ink)}
+  .hidden-field{display:none !important}
+
+  /* Calculator */
+  .calc-band{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+  .box-facts{display:grid;gap:12px}
+  .fact{
+    display:flex;gap:14px;align-items:flex-start;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  }
+  .fact .num{
+    font-family:"Playfair Display",serif;font-size:22px;font-weight:700;color:var(--accent);
+    line-height:1;flex:none;padding-top:2px;min-width:52px;
+  }
+  .fact h3{font-family:"DM Sans",sans-serif;font-size:15.5px;font-weight:700;margin-bottom:2px}
+  .fact p{font-size:14px;color:var(--ink-soft)}
+  .calc-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:24px;box-shadow:var(--shadow);
+  }
+  .calc-card h3{font-size:21px;margin-bottom:4px}
+  .calc-card .sub{font-size:14px;color:var(--ink-soft);margin-bottom:20px}
+  .stepper{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+  .step-btn{
+    width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+    background:var(--bg);color:var(--ink);font-size:24px;cursor:pointer;line-height:1;
+    display:grid;place-items:center;flex:none;font-family:inherit;
+  }
+  .step-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .step-val{text-align:center;min-width:86px}
+  .step-val b{font-size:30px;font-family:"Playfair Display",serif;display:block;line-height:1}
+  .step-val span{font-size:12.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+  .calc-lines{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:9px;font-size:15px}
+  .calc-lines .row{display:flex;justify-content:space-between;gap:16px}
+  .calc-lines .row span{color:var(--ink-soft)}
+  .calc-lines .row.total{font-size:19px;font-weight:700;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+  .calc-lines .row.total span{color:var(--ink)}
+  .calc-lines .row.total b{color:var(--accent)}
+  .delivery-note{
+    margin-top:16px;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.45;
+    background:var(--gold-soft);color:var(--ink);
+  }
+  .delivery-note.free{background:var(--green-soft)}
+  .calc-card .btn{width:100%;margin-top:18px}
+  .qty-controls{display:grid;gap:14px;margin-bottom:18px}
+  .qty-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .qty-row label{font-size:14.5px;font-weight:700;line-height:1.25}
+  .qty-row label span{display:block;font-size:12.5px;font-weight:500;color:var(--ink-faint);margin-top:2px}
+  .qty-stepper{display:flex;align-items:center;gap:10px;flex:none}
+  .qty-stepper .step-btn{width:42px;height:42px;font-size:22px}
+  .qty-input{width:64px;text-align:center;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font-size:18px;font-weight:700;padding:8px 4px;font-family:inherit}
+  .price-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:999px;vertical-align:middle;margin-left:6px}
+  .price-badge.menudeo{background:var(--gold-soft);color:var(--gold)}
+  .price-badge.mayoreo{background:var(--green-soft);color:var(--green)}
+  .threshold-note{margin-top:12px;font-size:13.5px;line-height:1.45;border-radius:10px;padding:11px 13px;background:var(--accent-soft);color:var(--ink)}
+  .threshold-note.ok{background:var(--green-soft)}
+  .form-live{margin-top:4px;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:13px 15px;font-size:14.5px;line-height:1.55}
+  .form-live b{color:var(--ink)}
+  .form-live .fl-total{font-size:17px;font-weight:700;color:var(--accent)}
+
+  /* Why order by the box */
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .why-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .why-card h3{font-size:19px;margin-bottom:6px}
+  .why-card p{font-size:14.5px;color:var(--ink-soft)}
+  .why-card p b{color:var(--ink)}
+  .why-card .big{font-family:"Playfair Display",serif;font-size:26px;font-weight:700;color:var(--accent);display:block;margin-bottom:6px;line-height:1.1}
+  .split-table{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px}
+  .split-table h3{font-size:18px;margin-bottom:6px}
+  .split-table>p{font-size:14.5px;color:var(--ink-soft);margin-bottom:14px}
+  .split-rows{display:grid;gap:8px}
+  .split-row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;font-size:15px;border-top:1px dashed var(--line);padding-top:9px}
+  .split-row:first-child{border-top:0;padding-top:0}
+  .split-row span{color:var(--ink-soft)}
+  .split-row b{color:var(--ink);white-space:nowrap}
+  @media (max-width:820px){ .why-grid{grid-template-columns:1fr} }
+  .rec-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .rec-card h3{font-size:20px;margin-bottom:12px}
+  .rec-card ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .rec-card li{font-size:15px;color:var(--ink-soft);padding-left:22px;position:relative}
+  .rec-card li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  .rec-card li b{color:var(--ink)}
+  .earn-note{margin-top:14px;font-size:13.5px;color:var(--ink-faint);line-height:1.5}
+
+  /* Shipping & payment */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .info-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .info-card h3{font-size:20px;margin-bottom:12px}
+  .info-card ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .info-card li{font-size:15px;color:var(--ink-soft);padding-left:22px;position:relative}
+  .info-card li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  .info-card li b{color:var(--ink)}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:step}
+  .step{padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+  .step .n{
+    width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:grid;place-items:center;font-weight:700;font-size:15px;margin-bottom:12px;
+  }
+  .step h3{font-family:"DM Sans",sans-serif;font-size:15.5px;font-weight:700;margin-bottom:4px}
+  .step p{font-size:14px;color:var(--ink-soft)}
+
+  /* Order form */
+  .order-band{background:var(--bg-soft);border-top:1px solid var(--line)}
+  .order-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
+  form{display:grid;gap:14px}
+  .field{display:grid;gap:6px}
+  .field label{font-size:14px;font-weight:600}
+  .field label .opt{color:var(--ink-faint);font-weight:500}
+  .field input,.field select,.field textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;background:var(--surface);
+    color:var(--ink);padding:11px 13px;font-size:15.5px;font-family:inherit;min-height:48px;
+  }
+  .field textarea{min-height:84px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field-row.single{grid-template-columns:1fr}
+  .field-row-3{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}
+  .summary-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;
+    box-shadow:var(--shadow);position:sticky;top:16px;
+  }
+  .summary-card h3{font-size:20px;margin-bottom:6px}
+  .summary-card .sub{font-size:14px;color:var(--ink-soft);margin-bottom:16px}
+  .summary-box{
+    background:var(--bg);border:1px dashed var(--line);border-radius:10px;
+    padding:16px;font-size:14.5px;white-space:pre-wrap;word-break:break-word;
+    min-height:150px;line-height:1.6;color:var(--ink);
+  }
+  .summary-box.empty{color:var(--ink-faint)}
+  .summary-actions{display:grid;gap:10px;margin-top:16px}
+  .summary-actions .btn{width:100%}
+  .copy-ok{font-size:14px;color:var(--green);font-weight:600;text-align:center;min-height:20px}
+  .form-error{font-size:14px;color:var(--accent);font-weight:600;min-height:20px}
+
+  /* QR de pedidos */
+  .qr-card{
+    display:flex;gap:26px;align-items:center;
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:24px 28px;box-shadow:var(--shadow);margin-bottom:32px;
+  }
+  .qr-frame{
+    flex:none;width:190px;height:190px;background:#ffffff;border:1px solid var(--line);
+    border-radius:14px;padding:12px;display:grid;place-items:center;
+  }
+  .qr-frame img{width:100%;height:100%;object-fit:contain}
+  .qr-copy h3{font-size:clamp(22px,3vw,28px);font-weight:600;margin-bottom:8px}
+  .qr-copy p{font-size:15.5px;color:var(--ink-soft);max-width:34em}
+  .qr-copy p b{color:var(--ink)}
+  .qr-hint{font-size:13.5px;color:var(--ink-faint);margin-top:10px}
+  @media (max-width:640px){
+    .qr-card{flex-direction:column;text-align:center;padding:24px 20px}
+    .qr-copy p{margin:0 auto}
+  }
+
+
+  footer{border-top:1px solid var(--line);padding:30px 0 40px}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  .foot p{font-size:14px;color:var(--ink-soft)}
+  .foot .brand-name{font-size:20px}
+
+  @media (max-width:820px){
+    .hero-grid,.calc-grid,.order-grid{grid-template-columns:1fr}
+    .perso-grid{grid-template-columns:1fr}
+    .occ-grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .two-col{grid-template-columns:1fr}
+    .summary-card{position:static}
+    .hero{padding-top:30px}
+  }
+  @media (max-width:640px){
+    .gallery-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .occ-grid,.steps{grid-template-columns:1fr}
+    .field-row,.field-row-3{grid-template-columns:1fr}
+    section{padding:36px 0}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="garland" aria-hidden="true"></div>
+<div class="season-banner" role="note">
+  <svg class="i-navidad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2L9.5 4.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>
+  <svg class="i-valentin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+  <svg class="i-madres" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="6.6" r="3.1"/><circle cx="16.9" cy="10.2" r="3.1"/><circle cx="15" cy="15.9" r="3.1"/><circle cx="9" cy="15.9" r="3.1"/><circle cx="7.1" cy="10.2" r="3.1"/><circle cx="12" cy="11.4" r="2.3" fill="#b8862e"/></svg>
+  <svg class="i-graduaciones" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4L1 9l11 5 9-4.09V15h2V9L12 4z"/><path d="M5 11.9V16c0 1.66 3.13 3 7 3s7-1.34 7-3v-4.1l-7 3.18-7-3.18z"/></svg>
+  <span id="seasonGreeting">Temporada navideña · Diseños de Navidad listos para tus pedidos de diciembre</span>
+</div>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="brandline">
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div>
+          <div class="brand-name">Taxcositas</div>
+          <div class="brand-sub">Tazas de regalo · Mayoreo</div>
+        </div>
+      </div>
+      <p class="distributor-legend">Distribuidor exclusivo de tazas y sublimados GDL</p>
+      <h1>Tazas surtidas — <em id="seasonWord">diseños de temporada</em> — desde 1 pieza, con precio de caja desde 36</h1>
+      <p class="hero-lead">Tazas de 11 oz con diseños listos para regalo, hechas en nuestro propio taller. Pide desde <b>1 pieza suelta</b> o por <b>cajas de 36 piezas</b>, y combina ambas como quieras: de 1 a 35 piezas pagas $50 MXN c/u, y al llegar a 36 piezas o más, <b>todo tu pedido baja automáticamente a $28 MXN por pieza</b> (precio de caja). Envío por cuenta del comprador.</p>
+      <div class="price-row">
+        <span class="price-chip"><b>$50 MXN</b> por pieza <span>· 1 a 35 piezas</span></span>
+        <span class="price-chip"><b>$28 MXN</b> por pieza <span>· 36 piezas o más</span></span>
+        <span class="price-chip"><b>$1,008 MXN</b> caja de 36</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pedido">Armar mi pedido</a>
+        <a class="btn btn-whatsapp" href="https://wa.me/523318044018?text=Hola%20Taxcositas%2C%20me%20interesan%20las%20tazas%20al%20mayoreo.%20Quisiera%20informaci%C3%B3n%20para%20hacer%20un%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Pedir por WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/marketplace/item/1831998547796462" target="_blank" rel="noopener">Ver publicación en Marketplace</a>
+      </div>
+      <p class="hero-note">Atención directa del negocio, sin intermediarios. Zapopan, Jalisco.</p>
+    </div>
+    <figure class="hero-photo" style="margin:0">
+      <img src="__IMG_0__" alt="Dos tazas sublimadas de 11 oz con diseño navideño: un muñeco de nieve con un venadito y el mensaje «Que esta Navidad te llene de amor, paz, alegría y momentos inolvidables»" width="403" height="283" />
+      <figcaption><span><b>Diseño de temporada:</b> <span id="heroSeasonName">Navidad</span></span><span>11 oz · sublimado</span></figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- ============ OCCASIONS ============ -->
+<section aria-labelledby="ocasiones-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="ocasiones-titulo">Diseños para toda ocasión</h2>
+      <p>Cada caja va surtida con modelos variados de la temporada u ocasión que elijas, para que siempre tengas opciones para tus clientes. Tú decides el surtido: hasta 4 modelos diferentes por caja, con un mínimo de impresión de 9 piezas por modelo, o lo dejamos en nuestras manos.</p>
+    </div>
+    <div class="occ-grid">
+      <article class="occ" data-occ="navidad">
+        <span class="occ-badge">Temporada actual</span>
+        <div class="dot" style="background:#9c2b2e"></div>
+        <h3>Navidad</h3>
+        <p>Motivos navideños y mensajes de temporada, los favoritos de diciembre. <a href="#galeria-titulo">Ver los 139 diseños ↓</a></p>
+      </article>
+      <article class="occ" data-occ="madres">
+        <span class="occ-badge">Temporada actual</span>
+        <div class="dot" style="background:#c05a7d"></div>
+        <h3>Día de las Madres</h3>
+        <p>Diseños dedicados a mamá, ideales para el 10 de mayo.</p>
+      </article>
+      <article class="occ" data-occ="valentin">
+        <span class="occ-badge">Temporada actual</span>
+        <div class="dot" style="background:#b8862e"></div>
+        <h3>San Valentín</h3>
+        <p>Mensajes de amor y amistad para el 14 de febrero.</p>
+      </article>
+      <article class="occ" data-occ="cumpleanos">
+        <span class="occ-badge">Temporada actual</span>
+        <div class="dot" style="background:#2f6b4f"></div>
+        <h3>Cumpleaños</h3>
+        <p>Modelos festivos para celebrar cualquier edad, todo el año.</p>
+      </article>
+      <article class="occ" data-occ="graduaciones">
+        <span class="occ-badge">Temporada actual</span>
+        <div class="dot" style="background:#4a5d8a"></div>
+        <h3>Graduaciones</h3>
+        <p>Un detalle listo para entregar en fin de cursos.</p>
+      </article>
+      <article class="occ" data-occ="amistad">
+        <span class="occ-badge">Temporada actual</span>
+        <div class="dot" style="background:#7a4a8a"></div>
+        <h3>Amistad</h3>
+        <p>Frases y diseños para regalar entre amigos, en cualquier fecha.</p>
+      </article>
+    </div>
+    <p class="occ-note"><b>¿Otra ocasión en mente?</b> Cuéntanos en tu pedido qué celebración buscas y te confirmamos los modelos disponibles.</p>
+  </div>
+</section>
+
+<!-- ============ GALLERY: DISEÑOS DE NAVIDAD ============ -->
+<section class="gallery-band" aria-labelledby="galeria-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="galeria-titulo">Diseños de Navidad</h2>
+      <p>Los 139 diseños navideños del catálogo, tal como se ven impresos por ambos lados de la taza. Toca cualquier foto para verla más grande. Tu caja surtida puede incluir modelos como estos.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_1__" data-caption="Diseño 1 · Muñeco de nieve con venadito" aria-label="Ver más grande: Muñeco de nieve con venadito">
+          <img src="__IMG_1__" alt="Taza navideña con un muñeco de nieve junto a un venadito en tonos dorados y el mensaje «Que esta Navidad te llene de amor, paz, alegría y momentos inolvidables»" width="1154" height="542" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve con venadito</b><span>Diseño 1 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_2__" data-caption="Diseño 2 · Muñeco de nieve con farol" aria-label="Ver más grande: Muñeco de nieve con farol">
+          <img src="__IMG_2__" alt="Taza navideña roja con un muñeco de nieve con farol y nochebuenas, con los mensajes «Feliz Navidad» y «Te deseo Magia, Paz y Amor»" width="1154" height="548" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve con farol</b><span>Diseño 2 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_3__" data-caption="Diseño 3 · Familia de muñecos de nieve" aria-label="Ver más grande: Familia de muñecos de nieve">
+          <img src="__IMG_3__" alt="Taza navideña roja con una familia de tres muñecos de nieve entre esferas y bastones de caramelo, con los mensajes «Feliz Navidad» y «Te deseo Magia, Paz y Amor»" width="1154" height="542" loading="lazy" />
+        </button>
+        <figcaption><b>Familia de muñecos de nieve</b><span>Diseño 3 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_4__" data-caption="Diseño 4 · Snoopy navideño en cuadros" aria-label="Ver más grande: Snoopy navideño en cuadros">
+          <img src="__IMG_4__" alt="Taza navideña blanca con Snoopy en cuatro cuadros rojos y verdes con gorros y trajes de temporada, y el texto «Feliz Navidad»" width="1154" height="518" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy navideño en cuadros</b><span>Diseño 4 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_5__" data-caption="Diseño 5 · Snoopy Grinch" aria-label="Ver más grande: Snoopy Grinch">
+          <img src="__IMG_5__" alt="Taza navideña verde con Snoopy disfrazado de Grinch y el mensaje «Soy un auténtico Grinch antes de mi café»" width="1154" height="518" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy Grinch</b><span>Diseño 5 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_6__" data-caption="Diseño 6 · Snoopy Santa junto al árbol" aria-label="Ver más grande: Snoopy Santa junto al árbol">
+          <img src="__IMG_6__" alt="Taza navideña azul claro con Snoopy vestido de Santa junto a un árbol de Navidad y Woodstock, con el mensaje «Que la magia de la Navidad ilumine tu hogar y tu corazón»" width="1154" height="512" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy Santa junto al árbol</b><span>Diseño 6 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_7__" data-caption="Diseño 7 · Gnomo en la villa nevada" aria-label="Ver más grande: Gnomo en la villa nevada">
+          <img src="__IMG_7__" alt="Taza navideña con un gnomo con farol frente a casas nevadas y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Gnomo en la villa nevada</b><span>Diseño 7 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_8__" data-caption="Diseño 8 · Santa y gnomo con faroles" aria-label="Ver más grande: Santa y gnomo con faroles">
+          <img src="__IMG_8__" alt="Taza navideña con Santa y un gnomo con faroles en una villa nevada y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Santa y gnomo con faroles</b><span>Diseño 8 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_9__" data-caption="Diseño 9 · Muñeco de nieve con farol" aria-label="Ver más grande: Muñeco de nieve con farol">
+          <img src="__IMG_9__" alt="Taza navideña con un muñeco de nieve con farol junto a un lago nevado y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve con farol</b><span>Diseño 9 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_10__" data-caption="Diseño 10 · Santa con chocolate caliente" aria-label="Ver más grande: Santa con chocolate caliente">
+          <img src="__IMG_10__" alt="Taza navideña con Santa Claus sonriente con una taza de chocolate y el mensaje «Feliz Navidad y próspero año nuevo»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con chocolate caliente</b><span>Diseño 10 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_11__" data-caption="Diseño 11 · Venadito con bufanda verde" aria-label="Ver más grande: Venadito con bufanda verde">
+          <img src="__IMG_11__" alt="Taza navideña con un venadito dorado con bufanda verde y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Venadito con bufanda verde</b><span>Diseño 11 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_12__" data-caption="Diseño 12 · Muñeco de nieve con venadito" aria-label="Ver más grande: Muñeco de nieve con venadito">
+          <img src="__IMG_12__" alt="Taza navideña con un muñeco de nieve con gorro dorado junto a un venadito y el mensaje «Que esta Navidad te llene de amor, paz, alegría y momentos inolvidables»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve con venadito</b><span>Diseño 12 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_13__" data-caption="Diseño 13 · Muñeco de nieve junto al árbol" aria-label="Ver más grande: Muñeco de nieve junto al árbol">
+          <img src="__IMG_13__" alt="Taza navideña con un muñeco de nieve con gorro tejido junto a un arbolito y el mensaje «Que esta Navidad te llene de amor, paz, alegría y momentos inolvidables»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve junto al árbol</b><span>Diseño 13 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_14__" data-caption="Diseño 14 · Pingüino con regalo" aria-label="Ver más grande: Pingüino con regalo">
+          <img src="__IMG_14__" alt="Taza navideña con un pingüino con bufanda roja sosteniendo un regalo y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Pingüino con regalo</b><span>Diseño 14 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_15__" data-caption="Diseño 15 · Santa abrazando a su reno" aria-label="Ver más grande: Santa abrazando a su reno">
+          <img src="__IMG_15__" alt="Taza navideña con Santa Claus abrazando a un reno junto a regalos y el mensaje «Que esta Navidad te llene de amor, paz, alegría y momentos inolvidables»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Santa abrazando a su reno</b><span>Diseño 15 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_16__" data-caption="Diseño 16 · Mamá Claus con chocolate" aria-label="Ver más grande: Mamá Claus con chocolate">
+          <img src="__IMG_16__" alt="Taza navideña con Mamá Claus con una taza de chocolate y el mensaje «Feliz Navidad y próspero año nuevo»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Mamá Claus con chocolate</b><span>Diseño 16 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_17__" data-caption="Diseño 17 · Muñeco de nieve con farol" aria-label="Ver más grande: Muñeco de nieve con farol">
+          <img src="__IMG_17__" alt="Taza navideña con un muñeco de nieve con farol y nochebuenas sobre fondo rojo, con los mensajes «Feliz Navidad» y «Te deseo Magia, Paz y Amor»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve con farol</b><span>Diseño 17 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_18__" data-caption="Diseño 18 · Osito polar con regalos" aria-label="Ver más grande: Osito polar con regalos">
+          <img src="__IMG_18__" alt="Taza navideña con un osito polar con gorro de Santa entre regalos sobre fondo rojo, con los mensajes «Feliz Navidad» y «Te deseo Magia, Paz y Amor»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Osito polar con regalos</b><span>Diseño 18 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_19__" data-caption="Diseño 19 · Santa en la chimenea" aria-label="Ver más grande: Santa en la chimenea">
+          <img src="__IMG_19__" alt="Taza navideña con Santa Claus junto a una chimenea con regalos sobre fondo rojo, con los mensajes «Feliz Navidad» y «Te deseo Magia, Paz y Amor»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Santa en la chimenea</b><span>Diseño 19 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_20__" data-caption="Diseño 20 · Santa con oso polar" aria-label="Ver más grande: Santa con oso polar">
+          <img src="__IMG_20__" alt="Taza navideña con Santa Claus abrazando a un oso polar sobre fondo rojo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con oso polar</b><span>Diseño 20 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_21__" data-caption="Diseño 21 · Santa con muñeco de nieve" aria-label="Ver más grande: Santa con muñeco de nieve">
+          <img src="__IMG_21__" alt="Taza navideña con Santa Claus junto a un muñeco de nieve con bufanda azul sobre fondo naranja y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con muñeco de nieve</b><span>Diseño 21 · Naranja</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_22__" data-caption="Diseño 22 · Santa y reno" aria-label="Ver más grande: Santa y reno">
+          <img src="__IMG_22__" alt="Taza navideña con Santa Claus junto a un reno sobre fondo azul y el mensaje «Te deseo una feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Santa y reno</b><span>Diseño 22 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_23__" data-caption="Diseño 23 · Mike Wazowski navideño" aria-label="Ver más grande: Mike Wazowski navideño">
+          <img src="__IMG_23__" alt="Taza navideña con Mike Wazowski con gorro de Santa entre regalos y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Mike Wazowski navideño</b><span>Diseño 23 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_24__" data-caption="Diseño 24 · Santa con galleta de jengibre" aria-label="Ver más grande: Santa con galleta de jengibre">
+          <img src="__IMG_24__" alt="Taza navideña con Santa Claus junto a una galleta de jengibre sobre fondo verde y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con galleta de jengibre</b><span>Diseño 24 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_25__" data-caption="Diseño 25 · Pato Donald navideño" aria-label="Ver más grande: Pato Donald navideño">
+          <img src="__IMG_25__" alt="Taza navideña con el Pato Donald con gorro de Santa entre regalos y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Pato Donald navideño</b><span>Diseño 25 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_26__" data-caption="Diseño 26 · Bombón navideña" aria-label="Ver más grande: Bombón navideña">
+          <img src="__IMG_26__" alt="Taza navideña con Bombón, de Las Chicas Superpoderosas, con moño rojo y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Bombón navideña</b><span>Diseño 26 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_27__" data-caption="Diseño 27 · Burbuja navideña" aria-label="Ver más grande: Burbuja navideña">
+          <img src="__IMG_27__" alt="Taza navideña con Burbuja, de Las Chicas Superpoderosas, con gorro de Santa y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Burbuja navideña</b><span>Diseño 27 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_28__" data-caption="Diseño 28 · Daisy navideña" aria-label="Ver más grande: Daisy navideña">
+          <img src="__IMG_28__" alt="Taza navideña con la pata Daisy con gorro de Santa entre regalos y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Daisy navideña</b><span>Diseño 28 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_29__" data-caption="Diseño 29 · Princesa Aurora navideña" aria-label="Ver más grande: Princesa Aurora navideña">
+          <img src="__IMG_29__" alt="Taza navideña con la princesa Aurora con gorro de Santa y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Princesa Aurora navideña</b><span>Diseño 29 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_30__" data-caption="Diseño 30 · Blancanieves navideña" aria-label="Ver más grande: Blancanieves navideña">
+          <img src="__IMG_30__" alt="Taza navideña con Blancanieves con gorro de Santa y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Blancanieves navideña</b><span>Diseño 30 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_31__" data-caption="Diseño 31 · Bob Esponja navideño" aria-label="Ver más grande: Bob Esponja navideño">
+          <img src="__IMG_31__" alt="Taza navideña con Bob Esponja con gorro de Santa entre regalos y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Bob Esponja navideño</b><span>Diseño 31 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_32__" data-caption="Diseño 32 · Ariel navideña" aria-label="Ver más grande: Ariel navideña">
+          <img src="__IMG_32__" alt="Taza navideña con Ariel, la Sirenita, con gorro de Santa y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="872" loading="lazy" />
+        </button>
+        <figcaption><b>Ariel navideña</b><span>Diseño 32 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_33__" data-caption="Diseño 33 · Hoja de catálogo · 8 diseños blancos" aria-label="Ver más grande: Hoja de catálogo · 8 diseños blancos">
+          <img src="__IMG_33__" alt="Taza navideña con hoja de catálogo con ocho diseños navideños en blanco y dorado: venado, Santa, Mamá Claus, pingüino, muñecos de nieve, galleta de jengibre y reno" width="1154" height="542" loading="lazy" />
+        </button>
+        <figcaption><b>Hoja de catálogo · 8 diseños blancos</b><span>Diseño 33 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_34__" data-caption="Diseño 34 · Hoja de catálogo · 6 diseños rojos" aria-label="Ver más grande: Hoja de catálogo · 6 diseños rojos">
+          <img src="__IMG_34__" alt="Taza navideña con hoja de catálogo con seis diseños navideños rojos con el mensaje «Te deseo Magia, Paz y Amor»: osito, muñecos de nieve, nacimiento, Santa y chimenea" width="1154" height="834" loading="lazy" />
+        </button>
+        <figcaption><b>Hoja de catálogo · 6 diseños rojos</b><span>Diseño 34 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_35__" data-caption="Diseño 35 · Aladdín navideño" aria-label="Ver más grande: Aladdín navideño">
+          <img src="__IMG_35__" alt="Taza navideña con Aladdín con gorro de Santa y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="872" loading="lazy" />
+        </button>
+        <figcaption><b>Aladdín navideño</b><span>Diseño 35 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_36__" data-caption="Diseño 36 · Bellota navideña" aria-label="Ver más grande: Bellota navideña">
+          <img src="__IMG_36__" alt="Taza navideña con Bellota, de Las Chicas Superpoderosas, con gorro de Santa y bastón de caramelo y el mensaje «Feliz Navidad»; se muestra también la plantilla del diseño" width="1154" height="871" loading="lazy" />
+        </button>
+        <figcaption><b>Bellota navideña</b><span>Diseño 36 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_37__" data-caption="Diseño 37 · Hoja de catálogo · 4 diseños aqua" aria-label="Ver más grande: Hoja de catálogo · 4 diseños aqua">
+          <img src="__IMG_37__" alt="Taza navideña con hoja de catálogo con cuatro diseños navideños en tono aqua con el mensaje «Que la magia de la Navidad ilumine tu hogar y tu corazón»: Santa, osito, muñeco de nieve y venadito" width="1154" height="551" loading="lazy" />
+        </button>
+        <figcaption><b>Hoja de catálogo · 4 diseños aqua</b><span>Diseño 37 · Aqua</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_38__" data-caption="Diseño 38 · Petirrojo entre regalos" aria-label="Ver más grande: Petirrojo entre regalos">
+          <img src="__IMG_38__" alt="Taza navideña con un petirrojo sobre regalos junto a un farol y el mensaje «Feliz Navidad» en letras doradas" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Petirrojo entre regalos</b><span>Diseño 38 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_39__" data-caption="Diseño 39 · Niña con su gato junto al árbol" aria-label="Ver más grande: Niña con su gato junto al árbol">
+          <img src="__IMG_39__" alt="Taza navideña con una niña acostada junto a su gato negro frente al árbol y el mensaje «Que la Navidad llene tu vida de momentos inolvidables»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Niña con su gato junto al árbol</b><span>Diseño 39 · Coral</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_40__" data-caption="Diseño 40 · Duendes con bastón de caramelo" aria-label="Ver más grande: Duendes con bastón de caramelo">
+          <img src="__IMG_40__" alt="Taza navideña con dos duendes junto a un bastón de caramelo gigante y el mensaje «Que la Magia de la Navidad llene tu vida de Amor, Paz y Felicidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Duendes con bastón de caramelo</b><span>Diseño 40 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_41__" data-caption="Diseño 41 · Moño verde «Feliz Navidad»" aria-label="Ver más grande: Moño verde «Feliz Navidad»">
+          <img src="__IMG_41__" alt="Taza navideña con un moño rojo con ramas y esferas sobre rayas verdes y doradas y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Moño verde «Feliz Navidad»</b><span>Diseño 41 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_42__" data-caption="Diseño 42 · Niña con gato y regalos" aria-label="Ver más grande: Niña con gato y regalos">
+          <img src="__IMG_42__" alt="Taza navideña con una niña con impermeable amarillo junto a su gato negro y regalos, con el mensaje «Que la Magia de la Navidad llene tu Vida»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Niña con gato y regalos</b><span>Diseño 42 · Coral</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_43__" data-caption="Diseño 43 · Duende con bastón de caramelo" aria-label="Ver más grande: Duende con bastón de caramelo">
+          <img src="__IMG_43__" alt="Taza navideña con una duende junto a un bastón de caramelo gigante y el mensaje «Que la Magia de la Navidad llene tu vida de Amor, Paz y Felicidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Duende con bastón de caramelo</b><span>Diseño 43 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_44__" data-caption="Diseño 44 · Santa y Mamá Claus con bastón" aria-label="Ver más grande: Santa y Mamá Claus con bastón">
+          <img src="__IMG_44__" alt="Taza navideña con Santa y Mamá Claus junto a un bastón de caramelo gigante y el mensaje «Que la Magia de la Navidad llene tu vida de Amor, Paz y Felicidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Santa y Mamá Claus con bastón</b><span>Diseño 44 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_45__" data-caption="Diseño 45 · Letrero «Que esta Navidad»" aria-label="Ver más grande: Letrero «Que esta Navidad»">
+          <img src="__IMG_45__" alt="Taza navideña con un letrero con moño y ramas sobre rayas rojas y verdes: «Que esta Navidad llene tu hogar de paz, amor y mucha felicidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Letrero «Que esta Navidad»</b><span>Diseño 45 · Rojo y verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_46__" data-caption="Diseño 46 · Estrellas y copos dorados" aria-label="Ver más grande: Estrellas y copos dorados">
+          <img src="__IMG_46__" alt="Taza navideña con estrellas y copos dorados con un letrero: «Que la Magia de la Navidad llene tu vida de alegría, amor y esperanza»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Estrellas y copos dorados</b><span>Diseño 46 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_47__" data-caption="Diseño 47 · Letrero «Disfruta la Navidad»" aria-label="Ver más grande: Letrero «Disfruta la Navidad»">
+          <img src="__IMG_47__" alt="Taza navideña con un letrero dorado con moño y pinos: «Disfruta la Navidad y que cada día esté lleno de amor, alegría y buenos deseos»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Letrero «Disfruta la Navidad»</b><span>Diseño 47 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_48__" data-caption="Diseño 48 · Botitas navideñas doradas" aria-label="Ver más grande: Botitas navideñas doradas">
+          <img src="__IMG_48__" alt="Taza navideña con un par de botitas navideñas doradas junto a la chimenea y el mensaje «Que la Navidad te traiga salud, unión y mucha felicidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Botitas navideñas doradas</b><span>Diseño 48 · Crema</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_49__" data-caption="Diseño 49 · Faroles y grandes bendiciones" aria-label="Ver más grande: Faroles y grandes bendiciones">
+          <img src="__IMG_49__" alt="Taza navideña con faroles, regalos y un muñeco de nieve con el mensaje «Que la Navidad llene tu vida de amor, paz y grandes bendiciones»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Faroles y grandes bendiciones</b><span>Diseño 49 · Azul y dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_50__" data-caption="Diseño 50 · Corona «Feliz Navidad»" aria-label="Ver más grande: Corona «Feliz Navidad»">
+          <img src="__IMG_50__" alt="Taza navideña con una corona con moño rojo y esferas doradas y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Corona «Feliz Navidad»</b><span>Diseño 50 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_51__" data-caption="Diseño 51 · Moño «Magia de la Navidad»" aria-label="Ver más grande: Moño «Magia de la Navidad»">
+          <img src="__IMG_51__" alt="Taza navideña con un moño rojo con renos dorados y el mensaje «Que la Magia de la Navidad llene tu hogar de amor y alegría»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Moño «Magia de la Navidad»</b><span>Diseño 51 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_52__" data-caption="Diseño 52 · Letrero «Que la Navidad traiga a tu vida»" aria-label="Ver más grande: Letrero «Que la Navidad traiga a tu vida»">
+          <img src="__IMG_52__" alt="Taza navideña con un letrero dorado con moño y renos: «Que la Navidad traiga a tu vida salud, unión, paz y grandes bendiciones»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Letrero «Que la Navidad traiga a tu vida»</b><span>Diseño 52 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_53__" data-caption="Diseño 53 · Estrellas doradas colgantes" aria-label="Ver más grande: Estrellas doradas colgantes">
+          <img src="__IMG_53__" alt="Taza navideña con estrellas y esferas doradas colgantes con el mensaje «Que la magia de la Navidad ilumine hoy y siempre tu vida»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Estrellas doradas colgantes</b><span>Diseño 53 · Crema</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_54__" data-caption="Diseño 54 · Copos en blanco y negro" aria-label="Ver más grande: Copos en blanco y negro">
+          <img src="__IMG_54__" alt="Taza navideña con copos de nieve y ramas en blanco y negro con el mensaje «Que esta Navidad te llene de luz, amor y nuevos comienzos»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Copos en blanco y negro</b><span>Diseño 54 · Blanco y negro</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_55__" data-caption="Diseño 55 · Copos rosas «Feliz Navidad»" aria-label="Ver más grande: Copos rosas «Feliz Navidad»">
+          <img src="__IMG_55__" alt="Taza navideña con copos de nieve rosas con una corona y el mensaje «Feliz Navidad — Que la esperanza ilumine siempre tu camino»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Copos rosas «Feliz Navidad»</b><span>Diseño 55 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_56__" data-caption="Diseño 56 · Pinos dorados" aria-label="Ver más grande: Pinos dorados">
+          <img src="__IMG_56__" alt="Taza navideña con pinos dorados con un letrero: «Que en esta Navidad se multipliquen la paz, la salud y los momentos felices»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Pinos dorados</b><span>Diseño 56 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_57__" data-caption="Diseño 57 · Grinch cocinero" aria-label="Ver más grande: Grinch cocinero">
+          <img src="__IMG_57__" alt="Taza navideña con el Grinch con gorro de Santa preparando galletas y el mensaje «Te deseo la mejor Navidad de todas»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch cocinero</b><span>Diseño 57 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_58__" data-caption="Diseño 58 · Grinch y su novia" aria-label="Ver más grande: Grinch y su novia">
+          <img src="__IMG_58__" alt="Taza navideña con el Grinch abrazando a su novia con gorro de Santa y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch y su novia</b><span>Diseño 58 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_59__" data-caption="Diseño 59 · Grinch pensativo con niña" aria-label="Ver más grande: Grinch pensativo con niña">
+          <img src="__IMG_59__" alt="Taza navideña con el Grinch pensativo junto a una niña con regalos y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch pensativo con niña</b><span>Diseño 59 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_60__" data-caption="Diseño 60 · Grinch y Santa «Sonrisas»" aria-label="Ver más grande: Grinch y Santa «Sonrisas»">
+          <img src="__IMG_60__" alt="Taza navideña con el Grinch y Santa Claus asomándose con el mensaje «Que esta Navidad llene tu vida de sonrisas»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch y Santa «Sonrisas»</b><span>Diseño 60 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_61__" data-caption="Diseño 61 · Grinch bromista «Ho Ho»" aria-label="Ver más grande: Grinch bromista «Ho Ho»">
+          <img src="__IMG_61__" alt="Taza navideña con el Grinch guiñando con gorro de Santa y la frase divertida «No estén ho ho jodiendo»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch bromista «Ho Ho»</b><span>Diseño 61 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_62__" data-caption="Diseño 62 · Familia Grinch" aria-label="Ver más grande: Familia Grinch">
+          <img src="__IMG_62__" alt="Taza navideña con la familia Grinch con gorros de Santa y el mensaje «Familia Grinch»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Familia Grinch</b><span>Diseño 62 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_63__" data-caption="Diseño 63 · Familia Grinch en rosa" aria-label="Ver más grande: Familia Grinch en rosa">
+          <img src="__IMG_63__" alt="Taza navideña con la familia Grinch con gorros rosas y el mensaje «Familia Grinch»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Familia Grinch en rosa</b><span>Diseño 63 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_64__" data-caption="Diseño 64 · Gnomo con reno y ardilla" aria-label="Ver más grande: Gnomo con reno y ardilla">
+          <img src="__IMG_64__" alt="Taza navideña con un gnomo de gorro verde con un reno y una ardilla junto a su puerta y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Gnomo con reno y ardilla</b><span>Diseño 64 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_65__" data-caption="Diseño 65 · Gnomo Santa con venadito" aria-label="Ver más grande: Gnomo Santa con venadito">
+          <img src="__IMG_65__" alt="Taza navideña con un gnomo Santa con un venadito en una villa nevada y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Gnomo Santa con venadito</b><span>Diseño 65 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_66__" data-caption="Diseño 66 · Grinch «Grinch Mode»" aria-label="Ver más grande: Grinch «Grinch Mode»">
+          <img src="__IMG_66__" alt="Taza navideña con el Grinch con gorro de Santa y un interruptor «Grinch Mode On/Off» sobre fondo verde" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch «Grinch Mode»</b><span>Diseño 66 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_67__" data-caption="Diseño 67 · Petirrojo sobre los regalos" aria-label="Ver más grande: Petirrojo sobre los regalos">
+          <img src="__IMG_67__" alt="Taza navideña con un petirrojo sobre regalos junto a faroles y el mensaje «Feliz Navidad» en letras doradas" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Petirrojo sobre los regalos</b><span>Diseño 67 · Dorado</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_68__" data-caption="Diseño 68 · Venadito en la villa al atardecer" aria-label="Ver más grande: Venadito en la villa al atardecer">
+          <img src="__IMG_68__" alt="Taza navideña con un venadito con bufanda frente a una cabaña nevada al atardecer y un letrero «Feliz Navidad»" width="1154" height="387" loading="lazy" />
+        </button>
+        <figcaption><b>Venadito en la villa al atardecer</b><span>Diseño 68 · Atardecer</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_69__" data-caption="Diseño 69 · Venadito con bufanda y letrero" aria-label="Ver más grande: Venadito con bufanda y letrero">
+          <img src="__IMG_69__" alt="Taza navideña con un venadito dorado con bufanda verde y el mensaje «Feliz Navidad», bajo el letrero de temporada del taller" width="1154" height="881" loading="lazy" />
+        </button>
+        <figcaption><b>Venadito con bufanda y letrero</b><span>Diseño 69 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_70__" data-caption="Diseño 70 · Santa carita en tono aqua" aria-label="Ver más grande: Santa carita en tono aqua">
+          <img src="__IMG_70__" alt="Taza navideña con la carita de Santa Claus sobre fondo aqua y el mensaje «Que la magia de la Navidad ilumine tu hogar y tu corazón», bajo el letrero de temporada del taller" width="1154" height="864" loading="lazy" />
+        </button>
+        <figcaption><b>Santa carita en tono aqua</b><span>Diseño 70 · Aqua</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_71__" data-caption="Diseño 71 · Familia de muñecos de nieve" aria-label="Ver más grande: Familia de muñecos de nieve">
+          <img src="__IMG_71__" alt="Taza navideña con una familia de muñecos de nieve con faroles y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Familia de muñecos de nieve</b><span>Diseño 71 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_72__" data-caption="Diseño 72 · Muñeco de nieve con niña" aria-label="Ver más grande: Muñeco de nieve con niña">
+          <img src="__IMG_72__" alt="Taza navideña con un muñeco de nieve junto a una niña frente al árbol iluminado y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Muñeco de nieve con niña</b><span>Diseño 72 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_73__" data-caption="Diseño 73 · Santa patinando" aria-label="Ver más grande: Santa patinando">
+          <img src="__IMG_73__" alt="Taza navideña con Santa Claus patinando en una villa nevada y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Santa patinando</b><span>Diseño 73 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_74__" data-caption="Diseño 74 · Niña con farol en la villa" aria-label="Ver más grande: Niña con farol en la villa">
+          <img src="__IMG_74__" alt="Taza navideña con una niña con farol frente a casas nevadas y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Niña con farol en la villa</b><span>Diseño 74 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_75__" data-caption="Diseño 75 · Santa con su lista junto al árbol" aria-label="Ver más grande: Santa con su lista junto al árbol">
+          <img src="__IMG_75__" alt="Taza navideña con Santa Claus leyendo su lista junto a un árbol iluminado y el mensaje «Feliz Navidad»" width="1154" height="459" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con su lista junto al árbol</b><span>Diseño 75 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_76__" data-caption="Diseño 76 · Gnomo con farol en la villa" aria-label="Ver más grande: Gnomo con farol en la villa">
+          <img src="__IMG_76__" alt="Taza navideña con un gnomo con farol en una villa nevada y el mensaje «Feliz Navidad»" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Gnomo con farol en la villa</b><span>Diseño 76 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_77__" data-caption="Diseño 77 · Reno sobre un cupcake" aria-label="Ver más grande: Reno sobre un cupcake">
+          <img src="__IMG_77__" alt="Taza navideña con un reno sobre un cupcake navideño entre regalos y el mensaje «Feliz Navidad»" width="1154" height="459" loading="lazy" />
+        </button>
+        <figcaption><b>Reno sobre un cupcake</b><span>Diseño 77 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_78__" data-caption="Diseño 78 · Vaquita junto al árbol" aria-label="Ver más grande: Vaquita junto al árbol">
+          <img src="__IMG_78__" alt="Taza navideña con una vaquita con bufanda junto a un árbol con regalos y el mensaje «Feliz Navidad»" width="1154" height="459" loading="lazy" />
+        </button>
+        <figcaption><b>Vaquita junto al árbol</b><span>Diseño 78 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_79__" data-caption="Diseño 79 · Muñecos de nieve en la nieve" aria-label="Ver más grande: Muñecos de nieve en la nieve">
+          <img src="__IMG_79__" alt="Taza navideña con muñecos de nieve con faroles en una villa nevada y el mensaje «Feliz Navidad»" width="1154" height="459" loading="lazy" />
+        </button>
+        <figcaption><b>Muñecos de nieve en la nieve</b><span>Diseño 79 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_80__" data-caption="Diseño 80 · Santa de nariz grande" aria-label="Ver más grande: Santa de nariz grande">
+          <img src="__IMG_80__" alt="Taza navideña con Santa Claus de nariz grande enredado en una cinta navideña y el mensaje «Feliz Navidad» junto a casas nevadas" width="1154" height="433" loading="lazy" />
+        </button>
+        <figcaption><b>Santa de nariz grande</b><span>Diseño 80 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_81__" data-caption="Diseño 81 · Gnomo Santa con reno" aria-label="Ver más grande: Gnomo Santa con reno">
+          <img src="__IMG_81__" alt="Taza navideña con un gnomo Santa con farol junto a un reno y el mensaje «Feliz Navidad» en una villa nevada" width="1154" height="461" loading="lazy" />
+        </button>
+        <figcaption><b>Gnomo Santa con reno</b><span>Diseño 81 · Azul noche</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_82__" data-caption="Diseño 82 · Snoopy Santa junto al árbol" aria-label="Ver más grande: Snoopy Santa junto al árbol">
+          <img src="__IMG_82__" alt="Taza navideña con Snoopy vestido de Santa junto a un árbol de Navidad y Woodstock, con el mensaje «Que la magia de la Navidad ilumine tu hogar y tu corazón»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy Santa junto al árbol</b><span>Diseño 82 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_83__" data-caption="Diseño 83 · Snoopy navideño en cuadros" aria-label="Ver más grande: Snoopy navideño en cuadros">
+          <img src="__IMG_83__" alt="Taza navideña con Snoopy en cuatro cuadros rojos y verdes con gorros y trajes de temporada, y el texto «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy navideño en cuadros</b><span>Diseño 83 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_84__" data-caption="Diseño 84 · Snoopy Grinch" aria-label="Ver más grande: Snoopy Grinch">
+          <img src="__IMG_84__" alt="Taza navideña con Snoopy disfrazado de Grinch y el mensaje «Soy un auténtico Grinch antes de mi café»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy Grinch</b><span>Diseño 84 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_85__" data-caption="Diseño 85 · Snoopy y sus amigos" aria-label="Ver más grande: Snoopy y sus amigos">
+          <img src="__IMG_85__" alt="Taza navideña con Snoopy, Woodstock, Charlie Brown, Lucy, Linus y Sally con gorros de Santa y el mensaje «Feliz Navidad»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Snoopy y sus amigos</b><span>Diseño 85 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_86__" data-caption="Diseño 86 · Grinch con copa" aria-label="Ver más grande: Grinch con copa">
+          <img src="__IMG_86__" alt="Taza navideña con el Grinch con gorro de Santa brindando con una copa y el mensaje «Feliz Navidad» en letras de colores" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch con copa</b><span>Diseño 86 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_87__" data-caption="Diseño 87 · Grinch junto al árbol" aria-label="Ver más grande: Grinch junto al árbol">
+          <img src="__IMG_87__" alt="Taza navideña con el Grinch con traje de Santa junto a un arbolito y el mensaje «Feliz Navidad» en letras de colores" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch junto al árbol</b><span>Diseño 87 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_88__" data-caption="Diseño 88 · Grinch bebé en el costal" aria-label="Ver más grande: Grinch bebé en el costal">
+          <img src="__IMG_88__" alt="Taza navideña con el Grinch bebé saliendo de un costal de regalos y el mensaje «¡Feliz Navidad!»" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch bebé en el costal</b><span>Diseño 88 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_89__" data-caption="Diseño 89 · Grinch en rosa" aria-label="Ver más grande: Grinch en rosa">
+          <img src="__IMG_89__" alt="Taza navideña con la cara del Grinch con gorro rosa sobre letras «Grinch» en rosa" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch en rosa</b><span>Diseño 89 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_90__" data-caption="Diseño 90 · Grinch letras rojas" aria-label="Ver más grande: Grinch letras rojas">
+          <img src="__IMG_90__" alt="Taza navideña con la cara del Grinch con gorro de Santa sobre letras «Grinch» en rojo" width="1154" height="534" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch letras rojas</b><span>Diseño 90 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_91__" data-caption="Diseño 91 · Grinch con gorro rosa y corazones" aria-label="Ver más grande: Grinch con gorro rosa y corazones">
+          <img src="__IMG_91__" alt="Taza navideña blanca con el Grinch con gorro rosa, lentes de corazón y chicle rosa en forma de corazón, y corazones rosas en el reverso" width="1600" height="733" loading="lazy" />
+        </button>
+        <figcaption><b>Grinch con gorro rosa y corazones</b><span>Diseño 91 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_92__" data-caption="Diseño 92 · Stitch con luces navideñas" aria-label="Ver más grande: Stitch con luces navideñas">
+          <img src="__IMG_92__" alt="Taza navideña blanca con Stitch con gorro de Santa enredado en luces de colores y el mensaje «Feliz Navidad» en el reverso" width="1600" height="733" loading="lazy" />
+        </button>
+        <figcaption><b>Stitch con luces navideñas</b><span>Diseño 92 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_93__" data-caption="Diseño 93 · Santa y reno bailando" aria-label="Ver más grande: Santa y reno bailando">
+          <img src="__IMG_93__" alt="Taza navideña blanca con Santa Claus y un reno bailando entre notas musicales, y Santa con su reno y regalos en el reverso" width="1600" height="733" loading="lazy" />
+        </button>
+        <figcaption><b>Santa y reno bailando</b><span>Diseño 93 · Blanco</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_94__" data-caption="Diseño 94 · Feliz Navidad con estrella roja" aria-label="Ver más grande: Feliz Navidad con estrella roja">
+          <img src="__IMG_94__" alt="Taza navideña blanca con el mensaje «¡Feliz Navidad!» en letras verdes, una estrella roja y ramitas de muérdago en ambos lados" width="1600" height="777" loading="lazy" />
+        </button>
+        <figcaption><b>Feliz Navidad con estrella roja</b><span>Diseño 94 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_95__" data-caption="Diseño 95 · Corazón rosa Feliz Navidad" aria-label="Ver más grande: Corazón rosa Feliz Navidad">
+          <img src="__IMG_95__" alt="Taza navideña blanca con un corazón rosa, el mensaje «Feliz Navidad» en rojo y verde y la carita de un muñeco de nieve" width="1600" height="779" loading="lazy" />
+        </button>
+        <figcaption><b>Corazón rosa Feliz Navidad</b><span>Diseño 95 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_96__" data-caption="Diseño 96 · Jengibre en globo aerostático" aria-label="Ver más grande: Jengibre en globo aerostático">
+          <img src="__IMG_96__" alt="Taza navideña blanca con un muñeco de jengibre con gorro de Santa en la canasta de un globo aerostático rosa, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="794" loading="lazy" />
+        </button>
+        <figcaption><b>Jengibre en globo aerostático</b><span>Diseño 96 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_97__" data-caption="Diseño 97 · Niña de jengibre con chocolate" aria-label="Ver más grande: Niña de jengibre con chocolate">
+          <img src="__IMG_97__" alt="Taza navideña blanca con una niña de jengibre de vestido rosa sosteniendo una taza de chocolate con crema, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="794" loading="lazy" />
+        </button>
+        <figcaption><b>Niña de jengibre con chocolate</b><span>Diseño 97 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_98__" data-caption="Diseño 98 · Jengibre con dona" aria-label="Ver más grande: Jengibre con dona">
+          <img src="__IMG_98__" alt="Taza navideña blanca con un muñeco de jengibre con gorro rosa abrazando una dona glaseada, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="794" loading="lazy" />
+        </button>
+        <figcaption><b>Jengibre con dona</b><span>Diseño 98 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_99__" data-caption="Diseño 99 · Jengibre con guitarra" aria-label="Ver más grande: Jengibre con guitarra">
+          <img src="__IMG_99__" alt="Taza navideña blanca con un muñeco de jengibre con moño rosa tocando la guitarra, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="804" loading="lazy" />
+        </button>
+        <figcaption><b>Jengibre con guitarra</b><span>Diseño 99 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_100__" data-caption="Diseño 100 · Jengibre en coche de caramelo" aria-label="Ver más grande: Jengibre en coche de caramelo">
+          <img src="__IMG_100__" alt="Taza navideña blanca con un muñeco de jengibre con gorro rosa manejando un coche rosa de caramelo, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="794" loading="lazy" />
+        </button>
+        <figcaption><b>Jengibre en coche de caramelo</b><span>Diseño 100 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_101__" data-caption="Diseño 101 · Santa rosa con regalos" aria-label="Ver más grande: Santa rosa con regalos">
+          <img src="__IMG_101__" alt="Taza navideña blanca con Santa Claus de traje rosa saludando junto a un bastón de caramelo y regalos, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="781" loading="lazy" />
+        </button>
+        <figcaption><b>Santa rosa con regalos</b><span>Diseño 101 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_102__" data-caption="Diseño 102 · Niña de jengibre con orejeras" aria-label="Ver más grande: Niña de jengibre con orejeras">
+          <img src="__IMG_102__" alt="Taza navideña blanca con una niña de jengibre con orejeras, bufanda y guantes rosas, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="793" loading="lazy" />
+        </button>
+        <figcaption><b>Niña de jengibre con orejeras</b><span>Diseño 102 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_103__" data-caption="Diseño 103 · Niña de jengibre en la nieve" aria-label="Ver más grande: Niña de jengibre en la nieve">
+          <img src="__IMG_103__" alt="Taza navideña blanca con una niña de jengibre con orejeras de estrella y bufanda rosa parada sobre la nieve, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="793" loading="lazy" />
+        </button>
+        <figcaption><b>Niña de jengibre en la nieve</b><span>Diseño 103 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_104__" data-caption="Diseño 104 · Jengibre esquiador" aria-label="Ver más grande: Jengibre esquiador">
+          <img src="__IMG_104__" alt="Taza navideña blanca con un muñeco de jengibre con gorro, bufanda rosa y lentes de sol esquiando, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="794" loading="lazy" />
+        </button>
+        <figcaption><b>Jengibre esquiador</b><span>Diseño 104 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_105__" data-caption="Diseño 105 · Niña de jengibre con regalo" aria-label="Ver más grande: Niña de jengibre con regalo">
+          <img src="__IMG_105__" alt="Taza navideña blanca con una niña de jengibre con orejeras, moño rosa y un regalo en las manos, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="794" loading="lazy" />
+        </button>
+        <figcaption><b>Niña de jengibre con regalo</b><span>Diseño 105 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_106__" data-caption="Diseño 106 · La mejor bibliotecaria" aria-label="Ver más grande: La mejor bibliotecaria">
+          <img src="__IMG_106__" alt="Taza navideña de asa café con una bibliotecaria entre libros y el mensaje «Para la mejor bibliotecaria del mundo · Feliz Navidad»" width="1600" height="548" loading="lazy" />
+        </button>
+        <figcaption><b>La mejor bibliotecaria</b><span>Diseño 106 · Café</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_107__" data-caption="Diseño 107 · La mejor artista" aria-label="Ver más grande: La mejor artista">
+          <img src="__IMG_107__" alt="Taza navideña de asa café con una artista con boina rosa entre pinceles y colores, y el mensaje «Para la mejor artista del mundo · Feliz Navidad»" width="1600" height="569" loading="lazy" />
+        </button>
+        <figcaption><b>La mejor artista</b><span>Diseño 107 · Café</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_108__" data-caption="Diseño 108 · El mejor artista" aria-label="Ver más grande: El mejor artista">
+          <img src="__IMG_108__" alt="Taza navideña de asa roja con un artista pintando un árbol de Navidad en su caballete, y el mensaje «Para el mejor artista del mundo · Feliz Navidad»" width="1600" height="572" loading="lazy" />
+        </button>
+        <figcaption><b>El mejor artista</b><span>Diseño 108 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_109__" data-caption="Diseño 109 · El mejor abogado" aria-label="Ver más grande: El mejor abogado">
+          <img src="__IMG_109__" alt="Taza navideña de asa vino con un abogado junto a la balanza de la justicia y regalos, y el mensaje «Para el mejor abogado del mundo · Feliz Navidad»" width="1600" height="571" loading="lazy" />
+        </button>
+        <figcaption><b>El mejor abogado</b><span>Diseño 109 · Vino</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_110__" data-caption="Diseño 110 · La mejor maestra" aria-label="Ver más grande: La mejor maestra">
+          <img src="__IMG_110__" alt="Taza navideña de asa roja con una maestra junto a una manzana y un reno de peluche, y el mensaje «Para la mejor maestra del mundo · Feliz Navidad»" width="1600" height="576" loading="lazy" />
+        </button>
+        <figcaption><b>La mejor maestra</b><span>Diseño 110 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_111__" data-caption="Diseño 111 · La mejor dentista" aria-label="Ver más grande: La mejor dentista">
+          <img src="__IMG_111__" alt="Taza navideña de asa café con una dentista junto a un diente con gorro de Santa y un reno, y el mensaje «Para la mejor dentista del mundo · Feliz Navidad»" width="1600" height="549" loading="lazy" />
+        </button>
+        <figcaption><b>La mejor dentista</b><span>Diseño 111 · Café</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_112__" data-caption="Diseño 112 · Santa con su costal, estilo pintura" aria-label="Ver más grande: Santa con su costal, estilo pintura">
+          <img src="__IMG_112__" alt="Taza navideña estilo pintura al óleo con Santa Claus cargando su costal de regalos entre esferas, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="783" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con su costal, estilo pintura</b><span>Diseño 112 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_113__" data-caption="Diseño 113 · Esferas pastel, estilo pintura" aria-label="Ver más grande: Esferas pastel, estilo pintura">
+          <img src="__IMG_113__" alt="Taza navideña estilo pintura con esferas colgantes en tonos pastel sobre un paisaje nevado, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="781" loading="lazy" />
+        </button>
+        <figcaption><b>Esferas pastel, estilo pintura</b><span>Diseño 113 · Pastel</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_114__" data-caption="Diseño 114 · Árbol pintado entre esferas" aria-label="Ver más grande: Árbol pintado entre esferas">
+          <img src="__IMG_114__" alt="Taza navideña estilo pintura con un árbol de Navidad y esferas flotando bajo un cielo de remolinos, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="782" loading="lazy" />
+        </button>
+        <figcaption><b>Árbol pintado entre esferas</b><span>Diseño 114 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_115__" data-caption="Diseño 115 · Renos y trineo, estilo pintura" aria-label="Ver más grande: Renos y trineo, estilo pintura">
+          <img src="__IMG_115__" alt="Taza navideña estilo pintura con los renos tirando el trineo de Santa entre esferas de colores, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="782" loading="lazy" />
+        </button>
+        <figcaption><b>Renos y trineo, estilo pintura</b><span>Diseño 115 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_116__" data-caption="Diseño 116 · Pinos nevados, estilo pintura" aria-label="Ver más grande: Pinos nevados, estilo pintura">
+          <img src="__IMG_116__" alt="Taza navideña estilo pintura con pinos nevados bajo un cielo de remolinos, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="780" loading="lazy" />
+        </button>
+        <figcaption><b>Pinos nevados, estilo pintura</b><span>Diseño 116 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_117__" data-caption="Diseño 117 · Santa en la noche estrellada" aria-label="Ver más grande: Santa en la noche estrellada">
+          <img src="__IMG_117__" alt="Taza navideña estilo noche estrellada con Santa Claus volando en su trineo sobre el pueblo, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="781" loading="lazy" />
+        </button>
+        <figcaption><b>Santa en la noche estrellada</b><span>Diseño 117 · Azul</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_118__" data-caption="Diseño 118 · Esferas sobre la nieve, estilo pintura" aria-label="Ver más grande: Esferas sobre la nieve, estilo pintura">
+          <img src="__IMG_118__" alt="Taza navideña estilo pintura con esferas rosas y doradas colgando sobre un bosque nevado, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="782" loading="lazy" />
+        </button>
+        <figcaption><b>Esferas sobre la nieve, estilo pintura</b><span>Diseño 118 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_119__" data-caption="Diseño 119 · Santa junto al árbol, estilo pintura" aria-label="Ver más grande: Santa junto al árbol, estilo pintura">
+          <img src="__IMG_119__" alt="Taza navideña estilo pintura con Santa Claus con su costal junto a un árbol adornado, y el mensaje «Feliz Navidad» en dorado en el reverso" width="1600" height="781" loading="lazy" />
+        </button>
+        <figcaption><b>Santa junto al árbol, estilo pintura</b><span>Diseño 119 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_120__" data-caption="Diseño 120 · Esferas de colores, estilo pintura" aria-label="Ver más grande: Esferas de colores, estilo pintura">
+          <img src="__IMG_120__" alt="Taza navideña estilo pintura cubierta de esferas rojas, verdes, azules y moradas, y el mensaje «Feliz Navidad» en el reverso" width="1600" height="782" loading="lazy" />
+        </button>
+        <figcaption><b>Esferas de colores, estilo pintura</b><span>Diseño 120 · Multicolor</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_121__" data-caption="Diseño 121 · Niña junto al árbol" aria-label="Ver más grande: Niña junto al árbol">
+          <img src="__IMG_121__" alt="Taza navideña roja con una niña de trenzas y gorro de Santa junto a un árbol con regalos, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="1452" loading="lazy" />
+        </button>
+        <figcaption><b>Niña junto al árbol</b><span>Diseño 121 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_122__" data-caption="Diseño 122 · Niña abrazando un reno" aria-label="Ver más grande: Niña abrazando un reno">
+          <img src="__IMG_122__" alt="Taza navideña roja con una niña abrazando a un reno entre nochebuenas, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="1471" loading="lazy" />
+        </button>
+        <figcaption><b>Niña abrazando un reno</b><span>Diseño 122 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_123__" data-caption="Diseño 123 · Señora Claus con casita de jengibre" aria-label="Ver más grande: Señora Claus con casita de jengibre">
+          <img src="__IMG_123__" alt="Taza navideña roja con la Señora Claus sosteniendo una casita de jengibre entre nochebuenas, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="1472" loading="lazy" />
+        </button>
+        <figcaption><b>Señora Claus con casita de jengibre</b><span>Diseño 123 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_124__" data-caption="Diseño 124 · Niña junto a la chimenea" aria-label="Ver más grande: Niña junto a la chimenea">
+          <img src="__IMG_124__" alt="Taza navideña roja con una niña con su taza de chocolate sentada junto a la chimenea encendida, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="783" loading="lazy" />
+        </button>
+        <figcaption><b>Niña junto a la chimenea</b><span>Diseño 124 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_125__" data-caption="Diseño 125 · Niña con canasta de dulces" aria-label="Ver más grande: Niña con canasta de dulces">
+          <img src="__IMG_125__" alt="Taza navideña roja con una niña con gorro de Santa y una canasta de dulces y bastones de caramelo, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="791" loading="lazy" />
+        </button>
+        <figcaption><b>Niña con canasta de dulces</b><span>Diseño 125 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_126__" data-caption="Diseño 126 · Señora Claus leyendo" aria-label="Ver más grande: Señora Claus leyendo">
+          <img src="__IMG_126__" alt="Taza navideña roja con la Señora Claus leyendo un libro junto a una nochebuena dorada, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="1472" loading="lazy" />
+        </button>
+        <figcaption><b>Señora Claus leyendo</b><span>Diseño 126 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_127__" data-caption="Diseño 127 · Niña abrazando un muñeco de nieve" aria-label="Ver más grande: Niña abrazando un muñeco de nieve">
+          <img src="__IMG_127__" alt="Taza navideña roja con una niña abrazando a un muñeco de nieve, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="1471" loading="lazy" />
+        </button>
+        <figcaption><b>Niña abrazando un muñeco de nieve</b><span>Diseño 127 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_128__" data-caption="Diseño 128 · Niña con cuernos de reno" aria-label="Ver más grande: Niña con cuernos de reno">
+          <img src="__IMG_128__" alt="Taza navideña roja con una niña con gorro de Santa y cuernos de reno, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="786" loading="lazy" />
+        </button>
+        <figcaption><b>Niña con cuernos de reno</b><span>Diseño 128 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_129__" data-caption="Diseño 129 · Señora Claus bailando" aria-label="Ver más grande: Señora Claus bailando">
+          <img src="__IMG_129__" alt="Taza navideña roja con la Señora Claus bailando entre nochebuenas, y el mensaje «Dulce Navidad» en el reverso" width="1600" height="779" loading="lazy" />
+        </button>
+        <figcaption><b>Señora Claus bailando</b><span>Diseño 129 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_130__" data-caption="Diseño 130 · Santa en trineo a rayas" aria-label="Ver más grande: Santa en trineo a rayas">
+          <img src="__IMG_130__" alt="Taza navideña de rayas rosas y azules con Santa Claus saludando desde su trineo, y el mensaje «Feliz Navidad y próspero Año Nuevo» en el reverso" width="1600" height="744" loading="lazy" />
+        </button>
+        <figcaption><b>Santa en trineo a rayas</b><span>Diseño 130 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_131__" data-caption="Diseño 131 · Reno con regalo a rayas" aria-label="Ver más grande: Reno con regalo a rayas">
+          <img src="__IMG_131__" alt="Taza navideña de rayas rosas y azules con un reno con gorro de Santa y bufanda roja sosteniendo un regalo, y el mensaje «Feliz Navidad y próspero Año Nuevo» en el reverso" width="1600" height="729" loading="lazy" />
+        </button>
+        <figcaption><b>Reno con regalo a rayas</b><span>Diseño 131 · Rosa</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_132__" data-caption="Diseño 132 · Princesa Peach navideña" aria-label="Ver más grande: Princesa Peach navideña">
+          <img src="__IMG_132__" alt="Taza navideña blanca con la Princesa Peach con vestido rojo de temporada sosteniendo una guirnalda con esferas, y el mensaje «Feliz Navidad» rodeado de flores en el reverso" width="1600" height="780" loading="lazy" />
+        </button>
+        <figcaption><b>Princesa Peach navideña</b><span>Diseño 132 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_133__" data-caption="Diseño 133 · Santa vintage con cascabeles" aria-label="Ver más grande: Santa vintage con cascabeles">
+          <img src="__IMG_133__" alt="Taza navideña blanca con un Santa Claus vintage cargando su costal de regalos y cascabeles dorados, con el mensaje «Merry Christmas» en ambos lados" width="1600" height="777" loading="lazy" />
+        </button>
+        <figcaption><b>Santa vintage con cascabeles</b><span>Diseño 133 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_134__" data-caption="Diseño 134 · Vegeta Santa con estrella" aria-label="Ver más grande: Vegeta Santa con estrella">
+          <img src="__IMG_134__" alt="Taza navideña blanca con Vegeta vestido de Santa sosteniendo una estrella dorada, y el dragón Shenlong con el mensaje «Feliz Navidad» en el reverso" width="1600" height="780" loading="lazy" />
+        </button>
+        <figcaption><b>Vegeta Santa con estrella</b><span>Diseño 134 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_135__" data-caption="Diseño 135 · Santa con bastón de caramelo" aria-label="Ver más grande: Santa con bastón de caramelo">
+          <img src="__IMG_135__" alt="Taza navideña blanca con un Santa Claus sonriente con bastón de caramelo y el mensaje «Merry Christmas» en ambos lados" width="1600" height="777" loading="lazy" />
+        </button>
+        <figcaption><b>Santa con bastón de caramelo</b><span>Diseño 135 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_136__" data-caption="Diseño 136 · Goku Santa en su nube" aria-label="Ver más grande: Goku Santa en su nube">
+          <img src="__IMG_136__" alt="Taza navideña blanca con Goku vestido de Santa cargando su costal sobre la nube voladora, y el dragón Shenlong con el mensaje «Feliz Navidad» en el reverso" width="1600" height="778" loading="lazy" />
+        </button>
+        <figcaption><b>Goku Santa en su nube</b><span>Diseño 136 · Rojo</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_137__" data-caption="Diseño 137 · Merry Christmas con Santa y reno" aria-label="Ver más grande: Merry Christmas con Santa y reno">
+          <img src="__IMG_137__" alt="Taza navideña blanca con las letras «Merry Christmas» en rojo y verde acompañadas de Santa Claus y un reno" width="1600" height="778" loading="lazy" />
+        </button>
+        <figcaption><b>Merry Christmas con Santa y reno</b><span>Diseño 137 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_138__" data-caption="Diseño 138 · Feliz Navidad verde con nochebuenas" aria-label="Ver más grande: Feliz Navidad verde con nochebuenas">
+          <img src="__IMG_138__" alt="Taza navideña blanca con el mensaje «¡Feliz Navidad!» en letras verdes decorado con nochebuenas y muérdago en ambos lados" width="1600" height="778" loading="lazy" />
+        </button>
+        <figcaption><b>Feliz Navidad verde con nochebuenas</b><span>Diseño 138 · Verde</span></figcaption>
+      </figure>
+      <figure class="g-item">
+        <button type="button" class="g-open" data-full="__IMG_139__" data-caption="Diseño 139 · Feliz Navidad con arbolito" aria-label="Ver más grande: Feliz Navidad con arbolito">
+          <img src="__IMG_139__" alt="Taza navideña blanca con el mensaje «¡Feliz Navidad!» en letras rojas, un gorro de Santa y un arbolito con esferas en ambos lados" width="1600" height="778" loading="lazy" />
+        </button>
+        <figcaption><b>Feliz Navidad con arbolito</b><span>Diseño 139 · Rojo</span></figcaption>
+      </figure>
+    </div>
+    <p class="gallery-note"><b>¿Te gusta uno en especial?</b> Menciona el número de diseño en las notas de tu pedido y te confirmamos disponibilidad. Las cajas van surtidas, así que entre más diseños pidas, más variedad recibes.</p>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar foto ampliada">×</button>
+  <figure>
+    <div id="lightboxSlot"></div>
+    <figcaption id="lightboxCap"></figcaption>
+  </figure>
+</div>
+
+<!-- ============ PERSONALIZATION & SPECIAL EVENTS ============ -->
+<section style="padding-top:0" aria-labelledby="personaliza-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="personaliza-titulo">¿Es para un evento especial? Lo hacemos a tu manera</h2>
+      <p>Además de los diseños de catálogo por ocasión y temporada, puedes pedir tazas pensadas solo para tu evento, con un diseño original y el texto que tú elijas.</p>
+    </div>
+    <div class="perso-grid">
+      <article class="perso-card">
+        <span class="tag">Evento especial</span>
+        <h3>Diseño original para tu evento</h3>
+        <p>Si tus tazas son para una celebración o para tu negocio, creamos un diseño distinto a los de catálogo, hecho para esa fecha.</p>
+        <ul>
+          <li><b>Bodas, XV años y bautizos</b> — nombres, fecha y motivo de tu celebración.</li>
+          <li><b>Primera comunión y graduaciones</b> — un recuerdo listo para entregar a tus invitados.</li>
+          <li><b>Eventos de empresa o negocio</b> — tu logo y los colores de tu marca.</li>
+          <li><b>Fiestas y reuniones</b> — cumpleaños, despedidas, aniversarios y más.</li>
+        </ul>
+        <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px">Al hacer tu pedido elige <b style="color:var(--ink)">«Evento especial — diseño original»</b> y descríbenos tu evento. Te confirmamos la propuesta de diseño antes de producir.</p>
+      </article>
+      <article class="perso-card gold-card">
+        <span class="tag gold">Leyenda personalizada</span>
+        <h3>El texto exacto que quieres en tu taza</h3>
+        <p>En cualquier pedido — de catálogo o de evento especial — puedes agregar una leyenda con tus palabras, tal como quieres que se imprima.</p>
+        <ul>
+          <li><b>Nombres</b> de la persona o los festejados.</li>
+          <li><b>Una frase o dedicatoria</b> corta y especial.</li>
+          <li><b>La fecha</b> de tu evento o celebración.</li>
+        </ul>
+        <div class="perso-example">
+          <span>Ejemplo de leyenda</span>
+          <em>«XV Años Valentina — 12 de diciembre de 2026»</em>
+        </div>
+        <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px">Escríbela en el campo <b style="color:var(--ink)">«Leyenda personalizada»</b> del formulario de pedido, con mayúsculas y acentos tal como debe ir impresa.</p>
+      </article>
+    </div>
+    <p class="perso-note"><b>¿Cómo se pide?</b> Baja al formulario, indica si tu pedido es de catálogo o de evento especial, describe tu evento si aplica y escribe tu leyenda. Todo eso viaja dentro del resumen que envías por Marketplace.</p>
+  </div>
+</section>
+
+<!-- ============ CALCULATOR ============ -->
+<section class="calc-band" aria-labelledby="caja-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="caja-titulo">Piezas sueltas o por caja: tú eliges</h2>
+      <p>Agrega piezas sueltas desde 1 o cajas completas desde 1 caja (36 piezas). La calculadora suma todas tus piezas y aplica el precio correcto: <b>1 a 35 piezas a $50 c/u</b> y <b>36 piezas o más a $28 c/u en todo el pedido</b>. Y en cada caja tú armas el surtido: <b>hasta 4 modelos diferentes</b>, con mínimo de impresión de <b>9 piezas por modelo</b>.</p>
+    </div>
+    <div class="calc-grid">
+      <div class="box-facts">
+        <div class="fact">
+          <div class="num">36</div>
+          <div>
+            <h3>Piezas por caja</h3>
+            <p>Cada caja trae 36 tazas de 11 oz con modelos surtidos.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">$50</div>
+          <div>
+            <h3>De 1 a 35 piezas</h3>
+            <p>Piezas sueltas a $50 MXN cada una, más envío. Sin mínimo: pide desde 1 pieza.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">$28</div>
+          <div>
+            <h3>Desde 36 piezas</h3>
+            <p>Al llegar a 36 piezas — sueltas, en caja o combinadas — todo el pedido se reajusta a $28 MXN por pieza.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">1</div>
+          <div>
+            <h3>Desde 1 pieza o 1 caja</h3>
+            <p>1 caja = 36 piezas = $1,008 MXN. También puedes sumar sueltas + cajas y el total se calcula solo.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">4</div>
+          <div>
+            <h3>Hasta 4 modelos por caja</h3>
+            <p>Arma tu caja con 1, 2, 3 o hasta 4 modelos diferentes, o pídela con el surtido variado de la casa. Tú decides cómo se reparte.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">9</div>
+          <div>
+            <h3>Mínimo 9 piezas por modelo</h3>
+            <p>Cada diseño se imprime desde 9 piezas: por eso una caja de 36 se reparte en 36 de un modelo, 18 y 18, 12 de tres modelos o 9 de cuatro modelos.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">11 oz</div>
+          <div>
+            <h3>Taza estándar</h3>
+            <p>Tamaño clásico de café, sublimada con diseños de regalo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-card">
+        <h3>Calculadora de pedido</h3>
+        <p class="sub">Agrega piezas sueltas, cajas, o ambas. Si el total llega a 36 piezas o más, el precio se reajusta solo a $28 por pieza.</p>
+        <div class="qty-controls">
+          <div class="qty-row">
+            <label for="calcPiezasInput">Piezas sueltas<span>Desde 1 pieza · $50 c/u si el total es menor a 36</span></label>
+            <div class="qty-stepper">
+              <button type="button" class="step-btn" id="menosPiezas" aria-label="Quitar una pieza suelta">−</button>
+              <input class="qty-input" id="calcPiezasInput" type="number" min="0" max="999" step="1" value="0" inputmode="numeric" aria-label="Piezas sueltas" />
+              <button type="button" class="step-btn" id="masPiezas" aria-label="Agregar una pieza suelta">+</button>
+            </div>
+          </div>
+          <div class="qty-row">
+            <label for="calcCajasInput">Cajas de 36 piezas<span>Desde 1 caja · $1,008 por caja</span></label>
+            <div class="qty-stepper">
+              <button type="button" class="step-btn" id="menos" aria-label="Quitar una caja">−</button>
+              <input class="qty-input" id="calcCajasInput" type="number" min="0" max="50" step="1" value="1" inputmode="numeric" aria-label="Cajas de 36 piezas" />
+              <button type="button" class="step-btn" id="mas" aria-label="Agregar una caja">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="calc-lines">
+          <div class="row"><span>Piezas totales</span><b id="piezasVal">36</b></div>
+          <div class="row"><span>Precio por pieza</span><b><span id="precioPiezaVal">$28 MXN</span><span class="price-badge mayoreo" id="precioBadge">Precio de caja</span></b></div>
+          <div class="row total"><span>Total de mercancía</span><b id="totalVal">$1,008 MXN</b></div>
+        </div>
+        <div class="threshold-note ok" id="thresholdNote">Ya aplicas precio de caja: $28 por pieza en todo tu pedido.</div>
+        <div class="delivery-note" id="deliveryNote">El envío corre por cuenta del comprador y se cotiza por separado.</div>
+        <a class="btn btn-primary" href="#pedido" id="calcToForm">Pedir con este total</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ORDER BY THE BOX ============ -->
+<section aria-labelledby="caja-conviene-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="caja-conviene-titulo">Por qué te conviene pedir por caja</h2>
+      <p>La caja no es solo «comprar más»: es pagar menos por taza y llevarte un surtido que se vende y se regala mejor. Estas son tus opciones:</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card">
+        <span class="big">$28 en vez de $50</span>
+        <h3>El mejor precio por taza</h3>
+        <p>Por caja cada taza te cuesta <b>$28 MXN</b> en lugar de $50 suelta: te ahorras <b>$22 por taza</b>, es decir <b>$792 por cada caja de 36</b> ($1,008 en vez de $1,800). Si revendes, ese ahorro es tu margen.</p>
+      </article>
+      <article class="why-card">
+        <span class="big">Hasta 4 modelos</span>
+        <h3>Mayor surtido en una sola caja</h3>
+        <p>No tienes que llevarte 36 tazas iguales: cada caja puede traer <b>hasta 4 modelos diferentes</b> de la ocasión que elijas. Más variedad para ofrecer, para que cada cliente o invitado encuentre su diseño favorito.</p>
+      </article>
+      <article class="why-card">
+        <span class="big">Tú decides el reparto</span>
+        <h3>El surtido, como tú lo quieras</h3>
+        <p>Elige los modelos y cómo se reparten las 36 piezas, o pídenos el <b>surtido variado de la casa</b> y lo armamos nosotros con los diseños de la temporada. Lo único fijo: cada modelo se imprime desde <b>9 piezas</b>.</p>
+      </article>
+      <article class="why-card">
+        <span class="big">36 piezas listas</span>
+        <h3>Inventario para vender o regalar</h3>
+        <p>Con una caja quedas surtido para tu negocio, tu evento o tus regalos de temporada sin quedarte corto ni hacer varios pedidos: <b>un solo envío, una sola caja, todo resuelto</b>.</p>
+      </article>
+    </div>
+    <div class="split-table">
+      <h3>Así se puede repartir tu caja de 36 piezas</h3>
+      <p>El mínimo de impresión por modelo es de 9 piezas, así que el reparto de cada caja queda en múltiplos sencillos. Si pides más de una caja, cada caja puede llevar un reparto distinto.</p>
+      <div class="split-rows">
+        <div class="split-row"><span>1 modelo — para un solo diseño o evento</span><b>36 piezas del mismo modelo</b></div>
+        <div class="split-row"><span>2 modelos</span><b>18 piezas de cada uno</b></div>
+        <div class="split-row"><span>3 modelos</span><b>12 piezas de cada uno</b></div>
+        <div class="split-row"><span>4 modelos — el mayor surtido</span><b>9 piezas de cada uno</b></div>
+        <div class="split-row"><span>Surtido variado de la casa</span><b>Lo armamos nosotros por ti</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECOMMENDATIONS & EARNINGS ============ -->
+<section style="padding-top:0" aria-labelledby="recomendaciones-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="recomendaciones-titulo">Recomendaciones para vender tus tazas</h2>
+      <p>Ideas sencillas para exhibirlas en tu negocio y un estimado de lo que puedes ganar por caja, con precios reales del mercado mexicano.</p>
+    </div>
+    <div class="two-col">
+      <div class="rec-card">
+        <h3>Ganancias posibles (estimadas)</h3>
+        <p style="font-size:14.5px;color:var(--ink-soft);margin-bottom:14px">En México, una taza sublimada de 11 oz con diseño se vende al público entre <b style="color:var(--ink)">$60 y $110</b>; lo más frecuente es entre <b style="color:var(--ink)">$70 y $90</b>. Tú la compras a <b style="color:var(--ink)">$28 por pieza</b> pidiendo por caja. Así se vería una caja de 36 ($1,008 de costo):</p>
+        <div class="split-rows">
+          <div class="split-row"><span>Si vendes a <b>$70</b> c/u → ganas $42 por taza</span><b>$2,520 de venta · $1,512 de ganancia</b></div>
+          <div class="split-row"><span>Si vendes a <b>$90</b> c/u → ganas $62 por taza</span><b>$3,240 de venta · $2,232 de ganancia</b></div>
+        </div>
+        <p class="earn-note">Cifras estimadas, no una garantía. Precios de referencia del mercado mexicano; tu ganancia depende de tu precio de venta y tu zona. Precio sugerido de venta: entre $70 y $90 por taza, para mover volumen con buena ganancia.</p>
+      </div>
+      <div class="rec-card">
+        <h3>Cómo exhibirlas y vender más</h3>
+        <ul>
+          <li><b>A la altura de los ojos y cerca de la caja registradora:</b> la taza de regalo es compra por impulso.</li>
+          <li><b>Arma un rincón de temporada:</b> ahora Navidad, junto a papel de regalo y tarjetas; en febrero, San Valentín. Deja 3–4 diseños visibles de frente.</li>
+          <li><b>Una taza de muestra fuera de su caja,</b> para que el cliente vea la calidad de la impresión.</li>
+          <li><b>Ofrécela como complemento:</b> «¿Ya tienes el regalo? Llévalo con su taza». También funciona como relleno de canastas y regalos corporativos.</li>
+          <li><b>Rota los diseños según la temporada</b> — Navidad, San Valentín, Día de las Madres, graduaciones — para que el cliente siempre vea algo nuevo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHIPPING & PAYMENT ============ -->
+<section aria-labelledby="envios-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="envios-titulo">Envíos y formas de pago</h2>
+    </div>
+    <div class="two-col">
+      <div class="info-card">
+        <h3>Entregas y envíos</h3>
+        <ul>
+          <li>El envío corre por cuenta del comprador y se cotiza por separado, pidas 1 pieza o varias cajas.</li>
+          <li>Precio según total de piezas: <b>1 a 35 piezas a $50 MXN c/u</b>; <b>36 piezas o más a $28 MXN c/u</b> en todo el pedido (sueltas, cajas o combinadas).</li>
+          <li>Para cotizar tu envío necesitamos tu <b>ciudad, estado y código postal</b> en el formulario de pedido.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Cómo se paga</h3>
+        <ul>
+          <li>El pago es por <b>transferencia o depósito</b> bancario.</li>
+          <li>Al confirmar tu pedido por mensaje, <b>te enviamos los datos de la cuenta CLABE</b> para que pagues.</li>
+          <li>Tu pedido se procesa una vez confirmado tu depósito o transferencia.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STEPS ============ -->
+<section style="padding-top:0" aria-labelledby="pasos-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pasos-titulo">Así de fácil es pedir</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Arma tu pedido</h3>
+        <p>Agrega desde 1 pieza suelta o desde 1 caja, combina ambas si quieres, y llena tus datos de entrega. El precio se ajusta solo según el total de piezas.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Envíalo por Marketplace</h3>
+        <p>Copia el resumen y mándalo por mensaje en nuestra publicación oficial.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Recibe tu CLABE y paga</h3>
+        <p>Te confirmamos disponibilidad y te pasamos los datos para transferencia o depósito.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Preparamos tu envío</h3>
+        <p>Empacamos tus cajas y coordinamos la entrega o el envío a tu destino.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORDER FORM ============ -->
+<section class="order-band" id="pedido" aria-labelledby="pedido-titulo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pedido-titulo">Levanta tu pedido</h2>
+      <p>Llena tus datos, agrega <b>piezas sueltas desde 1</b> y/o <b>cajas desde 1 caja (36 piezas c/u)</b> y genera el resumen. El total se calcula con todas tus piezas: <b>1 a 35 piezas a $50 MXN c/u</b>; si juntas <b>36 piezas o más, todo paga $28 MXN c/u</b>. Si tu taza es para un evento especial, elige esa opción, describe tu evento y escribe tu leyenda: todo viaja dentro del resumen. Después cópialo y envíalo por mensaje en nuestra publicación de Facebook Marketplace, donde confirmamos tu orden, tu envío y tus datos de pago.</p>
+    </div>
+    <div class="qr-card">
+      <div class="qr-frame">
+        <img src="__IMG_140__" alt="Código QR de pedidos de Taxcositas: al escanearlo abre la página con el catálogo completo y el formulario de pedido" width="900" height="900" loading="lazy" />
+      </div>
+      <div class="qr-copy">
+        <h3>Escanea y haz tu pedido</h3>
+        <p>Apunta la cámara de tu celular a este código QR para abrir la página de <b>Taxcositas</b>: ahí ves el catálogo completo con los 139 diseños, los precios por pieza ($50 de 1 a 35 piezas, $28 desde 36) y el formulario para levantar tu pedido en minutos.</p>
+        <p class="qr-hint">Compártelo con quien busque tazas al mayoreo: al escanearlo llega directo a esta página, sin buscar nada.</p>
+      </div>
+    </div>
+    <div class="order-grid">
+      <form id="orderForm" novalidate>
+        <div class="field">
+          <label for="f-nombre">Tu nombre</label>
+          <input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej. María González" />
+        </div>
+        <div class="field-row-3">
+          <div class="field">
+            <label for="f-ciudad">Ciudad</label>
+            <input id="f-ciudad" name="ciudad" type="text" autocomplete="address-level2" placeholder="Ej. Zapopan" />
+          </div>
+          <div class="field">
+            <label for="f-estado">Estado</label>
+            <input id="f-estado" name="estado" type="text" autocomplete="address-level1" placeholder="Ej. Jalisco" />
+          </div>
+          <div class="field">
+            <label for="f-cp">Código postal</label>
+            <input id="f-cp" name="cp" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="Ej. 45200" />
+          </div>
+        </div>
+        <div id="mugFields" style="display:grid;gap:14px">
+        <div class="field-row">
+          <div class="field">
+            <label for="f-piezas">Piezas sueltas <span class="opt">(desde 1)</span></label>
+            <input id="f-piezas" name="piezas" type="number" min="0" max="999" step="1" value="0" inputmode="numeric" />
+            <span style="font-size:13px;color:var(--ink-faint)">Escribe cuántas tazas sueltas quieres. Pon 0 si solo quieres cajas.</span>
+          </div>
+          <div class="field">
+            <label for="f-cajas">Cajas de 36 piezas <span class="opt">(desde 1 caja)</span></label>
+            <input id="f-cajas" name="cajas" type="number" min="0" max="50" step="1" value="1" inputmode="numeric" />
+            <span style="font-size:13px;color:var(--ink-faint)">Cada caja trae 36 piezas, con hasta 4 modelos diferentes (mínimo 9 por modelo). Pon 0 si solo quieres piezas sueltas.</span>
+          </div>
+        </div>
+        <div class="form-live" id="formLive" aria-live="polite">Total: <b>36 piezas</b> · <b>$28 MXN</b> por pieza (precio de caja) · <span class="fl-total">$1,008 MXN</span> + envío</div>
+        <div id="surtidoWrap" style="display:grid;gap:14px">
+          <div class="field">
+            <label for="f-surtido">¿Cómo quieres el surtido de tu caja?</label>
+            <select id="f-surtido" name="surtido">
+              <option value="Surtido variado de la casa (lo armamos nosotros)">Surtido variado de la casa — lo armamos nosotros</option>
+              <option value="1 modelo — 36 piezas del mismo diseño">1 modelo — 36 piezas del mismo diseño</option>
+              <option value="2 modelos — 18 piezas de cada uno">2 modelos — 18 piezas de cada uno</option>
+              <option value="3 modelos — 12 piezas de cada uno">3 modelos — 12 piezas de cada uno</option>
+              <option value="4 modelos — 9 piezas de cada uno (mayor surtido)">4 modelos — 9 piezas de cada uno (mayor surtido)</option>
+              <option value="Lo decido yo — indico el reparto en las notas (mínimo 9 piezas por modelo)">Lo decido yo — indico el reparto en las notas</option>
+            </select>
+            <span style="font-size:13px;color:var(--ink-faint)">Cada caja puede llevar hasta 4 modelos diferentes. El mínimo de impresión por modelo es de 9 piezas, por eso los repartos son 36, 18, 12 o 9 piezas por diseño. Si pides varias cajas, cada una puede llevar un surtido distinto: indícalo en las notas.</span>
+          </div>
+          <div class="field">
+            <label for="f-modelos">Modelos que quieres en tu caja <span class="opt">(opcional)</span></label>
+            <input id="f-modelos" name="modelos" type="text" maxlength="200" placeholder="Ej. Diseños 1, 5, 9 y 12 de Navidad" />
+            <span style="font-size:13px;color:var(--ink-faint)">Escribe los números o nombres de los diseños del catálogo que elegiste. Déjalo vacío si pediste el surtido variado de la casa.</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-ocasion">Ocasión principal</label>
+          <select id="f-ocasion" name="ocasion">
+            <option value="Surtido variado">Surtido variado</option>
+            <option value="Navidad">Navidad</option>
+            <option value="Día de las Madres">Día de las Madres</option>
+            <option value="San Valentín">San Valentín</option>
+            <option value="Cumpleaños">Cumpleaños</option>
+            <option value="Graduaciones">Graduaciones</option>
+            <option value="Amistad">Amistad</option>
+            <option value="Otra">Otra ocasión</option>
+          </select>
+          <span style="font-size:13px;color:var(--ink-faint)">Regla de precio: 1 a 35 piezas totales = $50 c/u. 36 piezas o más = $28 c/u en todo el pedido. Si buscas un diseño en especial, anota su número en las notas.</span>
+        </div>
+        <div class="field">
+          <label for="f-tipo">Tipo de pedido</label>
+          <select id="f-tipo" name="tipo">
+            <option value="Catálogo por ocasión / temporada">Catálogo por ocasión / temporada</option>
+            <option value="Evento especial — diseño original">Evento especial — diseño original</option>
+          </select>
+        </div>
+        <div class="field hidden-field" id="eventoWrap">
+          <label for="f-evento">Describe tu evento y el diseño que buscas</label>
+          <textarea id="f-evento" name="evento" placeholder="Ej. Boda el 20 de junio en Guadalajara, colores dorado y blanco, con nuestros nombres y la fecha. / Evento de empresa con nuestro logo…"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-leyenda">Leyenda personalizada <span class="opt">(opcional)</span></label>
+          <input id="f-leyenda" name="leyenda" type="text" maxlength="120" placeholder="Ej. XV Años Valentina — 12 de diciembre de 2026" />
+          <span style="font-size:13px;color:var(--ink-faint)">Escribe el texto exacto que quieres impreso en la taza: nombre, frase, fecha, etc. Déjalo vacío si no necesitas leyenda.</span>
+        </div>
+        </div>
+        <div class="field">
+          <label for="f-notas">Notas <span class="opt">(opcional)</span></label>
+          <textarea id="f-notas" name="notas" placeholder="Ej. Necesito el envío a otro estado, ¿me cotizan? / Busco modelos de una ocasión en especial…"></textarea>
+        </div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button type="submit" class="btn btn-primary" style="width:100%">Generar resumen de mi pedido</button>
+      </form>
+
+      <aside class="summary-card" aria-labelledby="resumen-titulo">
+        <h3 id="resumen-titulo">Resumen de tu pedido</h3>
+        <p class="sub">Aquí aparece tu pedido listo para enviar. Cópialo y pégalo en el mensaje de nuestra publicación de Marketplace.</p>
+        <div class="summary-box empty" id="summaryBox">Tu resumen aparecerá aquí cuando llenes el formulario.</div>
+        <div class="summary-actions">
+          <button type="button" class="btn btn-ghost" id="copyBtn" disabled>Copiar resumen del pedido</button>
+          <a class="btn btn-whatsapp" href="https://wa.me/523318044018?text=Hola%20Taxcositas%2C%20me%20interesan%20las%20tazas%20al%20mayoreo.%20Quisiera%20informaci%C3%B3n%20para%20hacer%20un%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Pedir por WhatsApp</a>
+          <a class="btn btn-primary" id="marketBtn" href="https://www.facebook.com/marketplace/item/1831998547796462" target="_blank" rel="noopener">Enviarlo por Marketplace</a>
+          <p class="copy-ok" id="copyOk" aria-live="polite"></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="brand-name">Taxcositas</div>
+      <p>Tazas sublimadas de 11 oz al mayoreo y por pieza · Zapopan, Jalisco</p>
+      <p class="foot-distributor">Distribuidor exclusivo de tazas y sublimados GDL</p>
+    </div>
+    <a class="btn btn-ghost" href="https://www.facebook.com/marketplace/item/1831998547796462" target="_blank" rel="noopener">Publicación oficial en Marketplace</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var PRECIO_CAJA = 28;
+  var PRECIO_MENUDEO = 50;
+  var PIEZAS_CAJA = 36;
+  var calcPiezas = 0;
+  var calcCajas = 1;
+
+  var piezasVal = document.getElementById('piezasVal');
+  var totalVal = document.getElementById('totalVal');
+  var precioPiezaVal = document.getElementById('precioPiezaVal');
+  var precioBadge = document.getElementById('precioBadge');
+  var thresholdNote = document.getElementById('thresholdNote');
+  var deliveryNote = document.getElementById('deliveryNote');
+  var calcPiezasInput = document.getElementById('calcPiezasInput');
+  var calcCajasInput = document.getElementById('calcCajasInput');
+  var formCajas = document.getElementById('f-cajas');
+  var formPiezas = document.getElementById('f-piezas');
+  var formLive = document.getElementById('formLive');
+  var surtidoWrap = document.getElementById('surtidoWrap');
+
+  function fmt(n){ return '$' + n.toLocaleString('es-MX') + ' MXN'; }
+  function precioPara(totalPiezas){ return totalPiezas >= PIEZAS_CAJA ? PRECIO_CAJA : PRECIO_MENUDEO; }
+  function clampNum(v, min, max){ v = parseInt(v, 10); if (isNaN(v)) v = min; if (v < min) v = min; if (v > max) v = max; return v; }
+
+  function renderCalc(syncForm){
+    calcPiezas = clampNum(calcPiezasInput.value, 0, 999);
+    calcCajas = clampNum(calcCajasInput.value, 0, 50);
+    calcPiezasInput.value = calcPiezas;
+    calcCajasInput.value = calcCajas;
+    var totalPiezas = calcPiezas + calcCajas * PIEZAS_CAJA;
+    var precio = precioPara(totalPiezas);
+    var total = totalPiezas * precio;
+    piezasVal.textContent = totalPiezas;
+    precioPiezaVal.textContent = fmt(precio);
+    totalVal.textContent = totalPiezas === 0 ? fmt(0) : fmt(total);
+    if (totalPiezas >= PIEZAS_CAJA){
+      precioBadge.textContent = 'Precio de caja';
+      precioBadge.className = 'price-badge mayoreo';
+      thresholdNote.className = 'threshold-note ok';
+      thresholdNote.textContent = 'Ya aplicas precio de caja: $28 por pieza en todo tu pedido (' + totalPiezas + ' piezas).';
+    } else if (totalPiezas === 0){
+      precioBadge.textContent = 'Menudeo';
+      precioBadge.className = 'price-badge menudeo';
+      thresholdNote.className = 'threshold-note';
+      thresholdNote.textContent = 'Agrega al menos 1 pieza suelta o 1 caja para ver tu total.';
+    } else {
+      precioBadge.textContent = 'Menudeo';
+      precioBadge.className = 'price-badge menudeo';
+      thresholdNote.className = 'threshold-note';
+      thresholdNote.textContent = 'Precio de menudeo: $50 por pieza. Te faltan ' + (PIEZAS_CAJA - totalPiezas) + ' pieza' + ((PIEZAS_CAJA - totalPiezas) === 1 ? '' : 's') + ' para que todo tu pedido baje a $28 por pieza.';
+    }
+    deliveryNote.className = 'delivery-note';
+    deliveryNote.innerHTML = 'El envío corre por cuenta del comprador y se cotiza por separado.';
+    if (syncForm !== false){
+      formPiezas.value = calcPiezas;
+      formCajas.value = calcCajas;
+      renderFormLive();
+    }
+  }
+
+  function renderFormLive(){
+    var p = clampNum(formPiezas.value, 0, 999);
+    var c = clampNum(formCajas.value, 0, 50);
+    var totalPiezas = p + c * PIEZAS_CAJA;
+    var precio = precioPara(totalPiezas);
+    var total = totalPiezas * precio;
+    if (surtidoWrap) surtidoWrap.style.display = c > 0 ? 'grid' : 'none';
+    if (totalPiezas === 0){
+      formLive.innerHTML = 'Agrega <b>al menos 1 pieza suelta o 1 caja</b> para calcular tu total.';
+    } else if (totalPiezas >= PIEZAS_CAJA){
+      formLive.innerHTML = 'Total: <b>' + totalPiezas + ' piezas</b> (' + p + ' suelta' + (p === 1 ? '' : 's') + ' + ' + c + ' caja' + (c === 1 ? '' : 's') + ' × 36) · <b>' + fmt(precio) + '</b> por pieza (precio de caja) · <span class="fl-total">' + fmt(total) + '</span> + envío';
+    } else {
+      formLive.innerHTML = 'Total: <b>' + totalPiezas + ' piezas</b> · <b>' + fmt(precio) + '</b> por pieza (menudeo) · <span class="fl-total">' + fmt(total) + '</span> + envío · Te faltan ' + (PIEZAS_CAJA - totalPiezas) + ' para precio de caja ($28 c/u).';
+    }
+    return { piezasSueltas: p, cajas: c, totalPiezas: totalPiezas, precio: precio, total: total };
+  }
+
+  document.getElementById('menos').addEventListener('click', function(){
+    calcCajasInput.value = clampNum(calcCajasInput.value, 0, 50) - 1;
+    renderCalc();
+  });
+  document.getElementById('mas').addEventListener('click', function(){
+    calcCajasInput.value = clampNum(calcCajasInput.value, 0, 50) + 1;
+    renderCalc();
+  });
+  document.getElementById('menosPiezas').addEventListener('click', function(){
+    calcPiezasInput.value = clampNum(calcPiezasInput.value, 0, 999) - 1;
+    renderCalc();
+  });
+  document.getElementById('masPiezas').addEventListener('click', function(){
+    calcPiezasInput.value = clampNum(calcPiezasInput.value, 0, 999) + 1;
+    renderCalc();
+  });
+  calcPiezasInput.addEventListener('input', function(){ renderCalc(); });
+  calcPiezasInput.addEventListener('change', function(){ renderCalc(); });
+  calcCajasInput.addEventListener('input', function(){ renderCalc(); });
+  calcCajasInput.addEventListener('change', function(){ renderCalc(); });
+  formPiezas.addEventListener('input', function(){
+    var r = renderFormLive();
+    calcPiezasInput.value = r.piezasSueltas;
+    calcCajasInput.value = r.cajas;
+    renderCalc(false);
+    // re-sync calc display without overwriting form
+    var tp = r.totalPiezas; var pr = r.precio;
+    piezasVal.textContent = tp;
+    precioPiezaVal.textContent = fmt(pr);
+    totalVal.textContent = fmt(r.total);
+  });
+  formCajas.addEventListener('input', function(){
+    var r = renderFormLive();
+    calcPiezasInput.value = r.piezasSueltas;
+    calcCajasInput.value = r.cajas;
+    renderCalc(false);
+    var tp = r.totalPiezas; var pr = r.precio;
+    piezasVal.textContent = tp;
+    precioPiezaVal.textContent = fmt(pr);
+    totalVal.textContent = fmt(r.total);
+    if (tp >= PIEZAS_CAJA){ precioBadge.textContent = 'Precio de caja'; precioBadge.className = 'price-badge mayoreo'; thresholdNote.className = 'threshold-note ok'; thresholdNote.textContent = 'Ya aplicas precio de caja: $28 por pieza en todo tu pedido (' + tp + ' piezas).'; }
+  });
+  formPiezas.addEventListener('change', function(){ renderFormLive(); });
+  formCajas.addEventListener('change', function(){ renderFormLive(); });
+  document.getElementById('calcToForm').addEventListener('click', function(){
+    renderCalc();
+  });
+  renderCalc();
+  renderFormLive();
+
+  /* ---------- Tipo de pedido: mostrar campo de evento ---------- */
+  var tipoSelect = document.getElementById('f-tipo');
+  var eventoWrap = document.getElementById('eventoWrap');
+  function syncTipo(){
+    var esEvento = tipoSelect.value.indexOf('Evento especial') === 0;
+    if (esEvento){
+      eventoWrap.classList.remove('hidden-field');
+    } else {
+      eventoWrap.classList.add('hidden-field');
+    }
+  }
+  tipoSelect.addEventListener('change', syncTipo);
+  syncTipo();
+
+  /* ---------- Order summary ---------- */
+  var form = document.getElementById('orderForm');
+  var summaryBox = document.getElementById('summaryBox');
+  var copyBtn = document.getElementById('copyBtn');
+  var copyOk = document.getElementById('copyOk');
+  var formError = document.getElementById('formError');
+  var lastSummary = '';
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var nombre = document.getElementById('f-nombre').value.trim();
+    var ciudad = document.getElementById('f-ciudad').value.trim();
+    var estado = document.getElementById('f-estado').value.trim();
+    var cp = document.getElementById('f-cp').value.trim();
+    var surtido = document.getElementById('f-surtido').value;
+    var modelos = document.getElementById('f-modelos').value.trim();
+    var ocasion = document.getElementById('f-ocasion').value;
+    var tipo = tipoSelect.value;
+    var esEvento = tipo.indexOf('Evento especial') === 0;
+    var evento = document.getElementById('f-evento').value.trim();
+    var leyenda = document.getElementById('f-leyenda').value.trim();
+    var notas = document.getElementById('f-notas').value.trim();
+    var calc = renderFormLive();
+    var nPiezasSueltas = calc.piezasSueltas;
+    var nCajas = calc.cajas;
+    var totalPiezas = calc.totalPiezas;
+    var precioAplicado = calc.precio;
+    var total = calc.total;
+
+    var faltan = [];
+    if (!nombre) faltan.push('tu nombre');
+    if (!ciudad) faltan.push('tu ciudad');
+    if (!estado) faltan.push('tu estado');
+    if (!cp) faltan.push('tu código postal');
+    if (totalPiezas < 1) faltan.push('al menos 1 pieza suelta o 1 caja');
+    if (esEvento && !evento) faltan.push('la descripción de tu evento / diseño');
+    if (faltan.length){
+      formError.textContent = 'Para armar tu resumen falta: ' + faltan.join(', ') + '.';
+      return;
+    }
+    formError.textContent = '';
+
+    var lineas = [
+      'PEDIDO TAXCOSITAS — Tazas sublimadas 11 oz',
+      '----------------------------------------',
+      'Nombre: ' + nombre,
+      'Entrega: ' + ciudad + ', ' + estado + ' (C.P. ' + cp + ')'
+    ];
+    var envioLinea = 'Envío: corre por cuenta del comprador y se cotiza por separado con tu ciudad y código postal.';
+    if (nPiezasSueltas > 0) lineas.push('Piezas sueltas: ' + nPiezasSueltas + ' pieza' + (nPiezasSueltas > 1 ? 's' : ''));
+    if (nCajas > 0) lineas.push('Cajas: ' + nCajas + ' caja' + (nCajas > 1 ? 's' : '') + ' surtida' + (nCajas > 1 ? 's' : '') + ' de 36 piezas (' + (nCajas * PIEZAS_CAJA) + ' piezas)');
+    if (nCajas > 0) lineas.push('Surtido de la caja: ' + surtido);
+    if (nCajas > 0 && modelos) lineas.push('Modelos elegidos: ' + modelos);
+    lineas.push('Piezas totales: ' + totalPiezas);
+    lineas.push('Precio por pieza: ' + fmt(precioAplicado) + (totalPiezas >= PIEZAS_CAJA ? ' (precio de caja — se reajustó todo el pedido porque el total llegó a 36 piezas o más)' : ' (menudeo — de 1 a 35 piezas)'));
+    lineas.push('Ocasión principal: ' + ocasion);
+    lineas.push('Tipo de pedido: ' + tipo);
+    lineas.push('Total de mercancía: ' + fmt(total));
+    if (esEvento && evento) lineas.push('Evento / diseño solicitado: ' + evento);
+    if (leyenda) lineas.push('Leyenda personalizada: «' + leyenda + '»');
+    lineas.push(envioLinea);
+    lineas.push('Pago: transferencia o depósito. Tu pedido se procesa una vez confirmado tu depósito o transferencia. Quedo en espera de los datos de la cuenta CLABE para pagar.');
+    if (notas) lineas.push('Notas: ' + notas);
+    lastSummary = lineas.join('\n');
+    summaryBox.textContent = lastSummary;
+    summaryBox.classList.remove('empty');
+    copyBtn.disabled = false;
+    copyOk.textContent = '';
+    summaryBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+
+  /* ---------- Galería: foto ampliada ---------- */
+  var lightbox = document.getElementById('lightbox');
+  var lightboxSlot = document.getElementById('lightboxSlot');
+  var lightboxCap = document.getElementById('lightboxCap');
+  var lightboxClose = document.getElementById('lightboxClose');
+  var lightboxImg = null;
+  var lastFocus = null;
+  function openLightbox(btn){
+    var img = btn.querySelector('img');
+    if (!lightboxImg){
+      lightboxImg = document.createElement('img');
+      lightboxSlot.appendChild(lightboxImg);
+    }
+    lightboxImg.src = btn.getAttribute('data-full');
+    lightboxImg.alt = img ? img.alt : '';
+    lightboxCap.textContent = btn.getAttribute('data-caption') || '';
+    lastFocus = btn;
+    lightbox.classList.add('open');
+    lightboxClose.focus();
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    if (lightboxImg && lightboxImg.parentNode){
+      lightboxImg.parentNode.removeChild(lightboxImg);
+      lightboxImg = null;
+    }
+    if (lastFocus) lastFocus.focus();
+  }
+  var openers = document.querySelectorAll('.g-open');
+  for (var g = 0; g < openers.length; g++){
+    (function(btn){
+      btn.addEventListener('click', function(){ openLightbox(btn); });
+    })(openers[g]);
+  }
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', function(ev){
+    if (ev.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', function(ev){
+    if (ev.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+  });
+
+  copyBtn.addEventListener('click', function(){
+    if (!lastSummary) return;
+    function done(){
+      copyOk.textContent = '✓ Resumen copiado. Ahora pégalo en el mensaje de Marketplace.';
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = lastSummary;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ copyOk.textContent = 'Selecciona el texto del resumen y cópialo manualmente.'; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastSummary).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+})();
+</script>
+<script>
+/* ---------- Tema de temporada: textos, ocasión destacada y nieve ---------- */
+(function(){
+  var season = document.documentElement.getAttribute('data-season') || 'general';
+  var DATA = {
+    navidad:      { word:'diseños de Navidad',        name:'Navidad',          greeting:'Temporada navideña · Diseños de Navidad listos para tus pedidos de diciembre', occ:'navidad' },
+    valentin:     { word:'diseños de San Valentín',   name:'San Valentín',     greeting:'Temporada de San Valentín · Diseños de amor y amistad para el 14 de febrero', occ:'valentin' },
+    madres:       { word:'diseños del Día de las Madres', name:'Día de las Madres', greeting:'Temporada del Día de las Madres · Diseños para mamá, listos para el 10 de mayo', occ:'madres' },
+    graduaciones: { word:'diseños de graduación',     name:'Graduaciones',     greeting:'Temporada de graduaciones · Diseños para celebrar el fin de cursos', occ:'graduaciones' },
+    general:      { word:'diseños de temporada',      name:'de temporada',     greeting:'', occ:null }
+  };
+  var d = DATA[season] || DATA.general;
+  var w = document.getElementById('seasonWord');
+  if (w) w.textContent = d.word;
+  var hn = document.getElementById('heroSeasonName');
+  if (hn) hn.textContent = d.name;
+  var g = document.getElementById('seasonGreeting');
+  if (g && d.greeting) g.textContent = d.greeting;
+  if (d.occ){
+    var card = document.querySelector('.occ[data-occ="' + d.occ + '"]');
+    if (card){
+      card.classList.add('current');
+      var grid = card.parentNode;
+      if (grid && grid.firstElementChild !== card) grid.insertBefore(card, grid.firstElementChild);
+    }
+  }
+
+  /* Nieve suave, solo en temporada navideña y sin movimiento reducido */
+  if (season !== 'navidad') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var canvas = document.getElementById('snow');
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext('2d');
+  var W = 0, H = 0, flakes = [];
+  function resize(){
+    W = document.documentElement.clientWidth;
+    H = document.documentElement.clientHeight;
+    canvas.width = W;
+    canvas.height = H;
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  var N = Math.min(90, Math.max(30, Math.floor(window.innerWidth / 14)));
+  for (var i = 0; i < N; i++){
+    flakes.push({ x: Math.random() * window.innerWidth, y: Math.random() * window.innerHeight, r: 1 + Math.random() * 2.2, s: .3 + Math.random() * .8, p: Math.random() * 6.28 });
+  }
+  var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  function tick(){
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = dark ? 'rgba(255,255,255,.75)' : 'rgba(150,160,180,.5)';
+    ctx.beginPath();
+    for (var i = 0; i < flakes.length; i++){
+      var f = flakes[i];
+      f.y += f.s;
+      f.p += .01;
+      f.x += Math.sin(f.p) * .4;
+      if (f.y > H + 4){ f.y = -4; f.x = Math.random() * W; }
+      ctx.moveTo(f.x, f.y);
+      ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+    }
+    ctx.fill();
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+<script src="imgdata-1.js"></script><script src="imgdata-2.js"></script><script src="imgdata-3.js"></script><script>
+document.querySelectorAll('[src^="__IMG_"],[data-full^="__IMG_"]').forEach(function(el){
+  ['src','data-full'].forEach(function(a){
+    var v=el.getAttribute(a);
+    if(v&&v.indexOf('__IMG_')===0){var id=parseInt(v.slice(6),10);if(window.IMGS[id])el.setAttribute(a,window.IMGS[id]);}
+  });
+});
+</script></body>
+</html>

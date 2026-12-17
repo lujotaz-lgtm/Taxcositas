@@ -118,6 +118,7 @@
   html[data-season="madres"] .season-banner svg.i-madres{display:block}
   html[data-season="graduaciones"] .season-banner svg.i-graduaciones{display:block}
   #snow{position:fixed;top:0;left:0;z-index:40;pointer-events:none;display:none}
+  #fx{position:fixed;top:0;left:0;z-index:45;pointer-events:none}
   html[data-season="navidad"] #snow{display:block}
   .occ-badge{
     display:none;position:absolute;top:14px;right:14px;font-size:11px;font-weight:700;
@@ -471,6 +472,7 @@
   <span id="seasonGreeting">Temporada navideña · Diseños de Navidad listos para tus pedidos de diciembre</span>
 </div>
 <canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
 
 <!-- ============ HERO ============ -->
 <header class="hero">
@@ -2288,5 +2290,65 @@ taxSustituir(document);
     a.addEventListener('click', function(){ abrir(a.getAttribute('data-open')); });
   });
 })();
-</script></body>
+</script><script>
+/* Animación por ocasión: al elegir una ocasión del catálogo caen sus símbolos
+   (Navidad: copos de nieve; San Valentín: corazones; Profesiones: birretes y
+   estrellas; Todos: mezcla). Se detiene sola a los 20 segundos. */
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var grid = document.getElementById('galeria-grid');
+  var cv = document.getElementById('fx');
+  if (!grid || !cv || !cv.getContext) return;
+  var ctx = cv.getContext('2d');
+  var SIMBOLOS = {
+    navidad: ['❄','❅','❆','✻'],
+    valentin: ['❤️','💗','💖','💕'],
+    profesiones: ['🎓','⭐','✨','🏅'],
+    todos: ['❄','❤️','🎓','⭐','💗','✨']
+  };
+  var W, H, partes = [], corriendo = false, ultimo = 0, hasta = 0, raf = null;
+  function medir(){ W = cv.width = window.innerWidth; H = cv.height = window.innerHeight; }
+  medir(); window.addEventListener('resize', medir);
+  function crear(cat){
+    var sims = SIMBOLOS[cat] || SIMBOLOS.todos;
+    partes = [];
+    for (var i = 0; i < 42; i++){
+      partes.push({
+        x: Math.random()*W, y: Math.random()*-H,
+        s: 14 + Math.random()*18,
+        v: 0.6 + Math.random()*1.4,
+        fase: Math.random()*Math.PI*2,
+        sim: sims[i % sims.length]
+      });
+    }
+  }
+  function paso(t){
+    if (!corriendo) return;
+    if (t > hasta){ corriendo = false; ctx.clearRect(0,0,W,H); raf = null; return; }
+    ctx.clearRect(0,0,W,H);
+    ctx.textAlign = 'center';
+    for (var i = 0; i < partes.length; i++){
+      var p = partes[i];
+      p.y += p.v; p.fase += 0.012;
+      if (p.y > H + 30){ p.y = -30; p.x = Math.random()*W; }
+      ctx.font = p.s + 'px serif';
+      ctx.globalAlpha = 0.85;
+      ctx.fillText(p.sim, p.x + Math.sin(p.fase)*18, p.y);
+    }
+    ctx.globalAlpha = 1;
+    raf = requestAnimationFrame(paso);
+  }
+  function lanzar(cat){
+    if (!SIMBOLOS[cat]) return;
+    crear(cat);
+    hasta = performance.now() + 20000;
+    if (!corriendo){ corriendo = true; raf = requestAnimationFrame(paso); }
+  }
+  new MutationObserver(function(){
+    var cat = grid.getAttribute('data-active');
+    if (cat) lanzar(cat);
+  }).observe(grid, { attributes: true, attributeFilter: ['data-active'] });
+})();
+</script>
+</body>
 </html>

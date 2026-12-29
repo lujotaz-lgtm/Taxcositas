@@ -159,7 +159,11 @@
   .brand-sub{font-size:12.5px;color:var(--ink-faint);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
   .hero h1{font-size:clamp(27px,4.3vw,43px);font-weight:600;margin-bottom:14px}
   .hero h1 em{font-style:italic;color:var(--accent)}
-  .hero-lead{font-size:17.5px;color:var(--ink-soft);max-width:34em;margin-bottom:22px}
+  .hero-lead{font-size:17.5px;color:var(--ink-soft);max-width:34em;margin-bottom:12px}
+  .hero-points{list-style:none;margin:0 0 22px;padding:0;font-size:16.5px;color:var(--ink-soft);max-width:34em}
+  .hero-points li{margin-bottom:7px;padding-left:20px;position:relative}
+  .hero-points li::before{content:"•";position:absolute;left:2px;color:var(--accent);font-weight:700}
+  .hero-points b{color:var(--ink)}
   .price-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
   .price-chip{
     background:var(--surface);border:1px solid var(--line);border-radius:999px;
@@ -494,7 +498,13 @@
       </div>
       <p class="distributor-legend">Distribuidor exclusivo de tazas y sublimados GDL</p>
       <h1>Tazas surtidas — <em id="seasonWord">diseños de temporada</em> — desde 1 pieza, con precio de caja desde 36</h1>
-      <p class="hero-lead">Tazas de 11 oz con diseños listos para regalo, hechas en nuestro propio taller. Pide desde <b>1 pieza suelta</b> o por <b>cajas de 36 piezas</b>, y combina ambas como quieras: de 1 a 35 piezas pagas $50 MXN c/u, y al llegar a 36 piezas o más, <b>todo tu pedido baja automáticamente a $28 MXN por pieza</b> (precio de caja). Envío por cuenta del comprador.</p>
+      <p class="hero-lead">Tazas de 11 oz con diseños listos para regalo, hechas en nuestro propio taller. <b>Armar tu pedido es así de simple:</b></p>
+      <ul class="hero-points">
+        <li><b>Pide como quieras:</b> desde 1 pieza suelta o por caja de 36 piezas o más.</li>
+        <li><b>De 1 a 35 piezas:</b> $50 MXN cada una.</li>
+        <li><b>Con 36 piezas o más:</b> todo tu pedido baja a <b>$28 MXN por pieza</b> (precio de caja).</li>
+        <li><b>El envío</b> corre por tu cuenta y se cotiza por separado.</li>
+      </ul>
       <div class="price-row">
         <span class="price-chip"><b>$50 MXN</b> por pieza <span>· 1 a 35 piezas</span></span>
         <span class="price-chip"><b>$28 MXN</b> por pieza <span>· 36 piezas o más</span></span>
